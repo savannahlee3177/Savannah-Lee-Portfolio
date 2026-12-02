@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Volo | Savannah Lee</title>
+  <meta name="description" content="A volunteer management platform designed to simplify volunteer scheduling and coordination." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="../index.html" class="logo">SL</a>
+    <nav>
+      <a href="../about.html">About</a>
+      <a href="../index.html#work" class="current">Work</a>
+      <a href="../experience.html">Experience</a>
+      <a href="../about.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="detail">
+      <a href="../index.html#work" class="back-link">← Back to Work</a>
+
+      <!-- Project Introduction -->
+      <header class="detail-header">
+        <p class="eyebrow">INFO 340 · Fall 2026</p>
+        <h1>Volo</h1>
+        <p class="detail-lede">
+          A volunteer management platform that simplifies
+          finding, signing up for, and coordinating volunteer
+          shifts while prioritizing accessibility and ease of use.
+        </p>
+      </header>
+
+      <!-- Project Overview -->
+      <dl class="facts">
+        <div>
+          <dt>My role</dt>
+          <dd>Frontend Developer</dd>
+        </div>
+        <div>
+          <dt>Team</dt>
+          <dd>Collaborative course project</dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>Fall 2026</dd>
+        </div>
+        <div>
+          <dt>Tools</dt>
+          <dd>React · JavaScript · HTML · CSS · Vite · React Router</dd>
+        </div>
+      </dl>
+
+      <!-- Project Cover -->
+      <figure class="detail-hero">
+        <img
+          class="thumb-4-img"
+          src="../img/volo-hero.jpg"
+          alt="Volo volunteer management platform"
+        />
+      </figure>
+
+      <!-- The Problem -->
+      <section class="detail-section">
+        <h2>The Problem</h2>
+        <p>
+          Volunteering is a meaningful way to get involved
+          in a community, but finding opportunities that
+          align with someone's schedule, interests, and
+          accessibility needs can be challenging.
+        </p>
+        <p>
+          Volunteer coordinators also face challenges when
+          organizing shifts, managing sign-ups, and finding
+          replacements when volunteers are no longer available.
+          Without a centralized platform, these responsibilities
+          can become difficult to manage.
+        </p>
+        <p>
+          Our goal was to create a platform that makes
+          volunteering more approachable while simplifying
+          scheduling and communication for both volunteers
+          and coordinators.
+        </p>
+      </section>
+
+      <!-- My Contributions -->
+      <section class="detail-section">
+        <h2>My Contributions</h2>
+        <ul class="detail-list">
+          <li>
+            Developed reusable React components to display
+            volunteer events and shift information consistently
+            throughout the platform.
+          </li>
+          <li>
+            Designed and implemented shift cards that communicate
+            important details, including dates, locations,
+            available roles, and accessibility information.
+          </li>
+          <li>
+            Built the individual shift detail page using
+            React Router and dynamic route parameters to
+            display event-specific information.
+          </li>
+          <li>
+            Integrated shift sign-up forms into the event
+            detail page, allowing users to view available
+            shifts and sign up for opportunities.
+          </li>
+          <li>
+            Incorporated semantic HTML and accessibility
+            considerations to create a more structured
+            and inclusive user experience.
+          </li>
+          <li>
+            Collaborated with teammates using Git and GitHub
+            to integrate components and maintain a consistent
+            website structure.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Process -->
+      <section class="detail-section">
+        <h2>Our Process</h2>
+
+        <ol class="process-list">
+          <li class="process-step">
+            <span class="process-num">01</span>
+            <div>
+              <h3>Understanding Volunteer Needs</h3>
+              <p>
+                We identified common challenges faced by
+                volunteers and coordinators, including
+                discovering opportunities, managing schedules,
+                finding shift coverage, and understanding
+                accessibility accommodations.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <span class="process-num">02</span>
+            <div>
+              <h3>Designing the Website Structure</h3>
+              <p>
+                We organized the platform around key user
+                tasks, including browsing opportunities,
+                viewing personal shifts, finding shifts
+                that need coverage, and managing volunteer
+                schedules.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <span class="process-num">03</span>
+            <div>
+              <h3>Building Reusable Components</h3>
+              <p>
+                I focused on developing reusable event and
+                shift components that display information
+                dynamically. This helped maintain consistency
+                across the platform while reducing repeated
+                code.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <span class="process-num">04</span>
+            <div>
+              <h3>Adding Interactivity and Navigation</h3>
+              <p>
+                We transitioned our initial website into
+                a React application, incorporating dynamic
+                content, interactive components, and
+                client-side routing to create a more
+                functional user experience.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Key Decisions -->
+      <section class="detail-section">
+        <h2>Key Design Decisions</h2>
+
+        <div class="decision">
+          <h3>Prioritizing Accessibility</h3>
+          <p>
+            We included accessibility information directly
+            within volunteer opportunities and provided
+            accessibility-based filtering options. This
+            helps volunteers identify opportunities that
+            align with their individual needs before
+            signing up.
+          </p>
+        </div>
+
+        <div class="decision">
+          <h3>Making Information Easy to Scan</h3>
+          <p>
+            I designed shift cards to communicate essential
+            information through clear headings, role labels,
+            dates, locations, and accessibility tags.
+            This allows users to compare opportunities
+            without opening every individual event.
+          </p>
+        </div>
+
+        <div class="decision">
+          <h3>Creating Reusable Components</h3>
+          <p>
+            Rather than building separate layouts for every
+            volunteer opportunity, I used reusable React
+            components and dynamic data to maintain a
+            consistent experience and make the application
+            easier to maintain.
+          </p>
+        </div>
+
+        <div class="decision">
+          <h3>Supporting Different User Roles</h3>
+          <p>
+            Volunteers and coordinators have different
+            responsibilities and goals. We designed separate
+            views to help each user access the information
+            and functionality most relevant to their role.
+          </p>
+        </div>
+      </section>
+
+      <!-- Key Features -->
+      <section class="detail-section">
+        <h2>Key Features</h2>
+
+        <div class="deliverables">
+          <div class="deliverable-card">
+            <span class="deliverable-num">01</span>
+            <h3>Volunteer Discovery</h3>
+            <p>
+              Browse volunteer opportunities and narrow
+              results based on dates, roles, and
+              accessibility needs.
+            </p>
+          </div>
+
+          <div class="deliverable-card">
+            <span class="deliverable-num">02</span>
+            <h3>Interactive Shift Sign-Ups</h3>
+            <p>
+              View detailed event information, explore
+              available shifts, and sign up for volunteer
+              opportunities.
+            </p>
+          </div>
+
+          <div class="deliverable-card">
+            <span class="deliverable-num">03</span>
+            <h3>Personal Shift Management</h3>
+            <p>
+              View claimed volunteer shifts and access
+              opportunities that need replacement
+              volunteers through a centralized interface.
+            </p>
+          </div>
+
+          <div class="deliverable-card">
+            <span class="deliverable-num">04</span>
+            <h3>Coordinator Tools</h3>
+            <p>
+              A dedicated coordinator view designed to
+              support volunteer scheduling and shift
+              management.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Optional Project Screenshots -->
+      <!--
+      <section class="detail-section">
+        <h2>A Closer Look</h2>
+
+        <div class="gallery">
+          <figure>
+            <img
+              src="../img/volo-browse.jpg"
+              alt="Volo volunteer browsing page"
+            />
+            <figcaption>
+              Browse and filter volunteer opportunities
+            </figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="../img/volo-shift.jpg"
+              alt="Volo shift detail page"
+            />
+            <figcaption>
+              Individual event and shift details
+            </figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="../img/volo-my-shifts.jpg"
+              alt="Volo personal shift management page"
+            />
+            <figcaption>
+              Personal volunteer shift management
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      -->
+
+      <!-- Outcome -->
+      <section class="detail-section">
+        <h2>Outcome</h2>
+        <p>
+          Our team developed a React-based volunteer
+          management application that brings opportunity
+          discovery, shift sign-ups, and scheduling into
+          one centralized platform.
+        </p>
+        <p>
+          Volo demonstrates how thoughtful web development
+          and accessible design can simplify everyday
+          processes for both volunteers and the organizations
+          that depend on them.
+        </p>
+      </section>
+
+      <!-- Reflection -->
+      <section class="detail-section">
+        <h2>What I Learned</h2>
+        <p>
+          Through Volo, I gained hands-on experience
+          transitioning from static HTML and CSS to a
+          dynamic React application. I became more
+          comfortable working with components, props,
+          dynamic rendering, and client-side routing.
+        </p>
+        <p>
+          Working on a shared codebase also taught me
+          the importance of writing reusable, organized
+          code and communicating with teammates to
+          maintain consistency across different parts
+          of an application.
+        </p>
+        <p>
+          This project helped me better understand how
+          technical decisions influence the user experience
+          and how accessibility can be incorporated
+          throughout the development process rather than
+          treated as an afterthought.
+        </p>
+      </section>
+
+      <!-- Optional Project Links -->
+      <!--
+      <div class="cta-row">
+        <a
+          href="YOUR_LIVE_PROJECT_URL"
+          class="btn primary"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Project ↗
+        </a>
+
+        <a
+          href="YOUR_GITHUB_URL"
+          class="btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View GitHub ↗
+        </a>
+      </div>
+      -->
+
+      <a href="../index.html#work" class="back-link bottom">
+        ← Back to Work
+      </a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-thanks">
+      Thanks for reading! Please
+      <a href="../about.html#contact">reach out</a> anytime.
+    </p>
+    <p class="copyright">
+      © <span id="year"></span> Savannah Lee
+    </p>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

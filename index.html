@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savannah Lee | Product, Health Tech, Design</title>
+  <meta name="description" content="Savannah Lee, Informatics student at the University of Washington focused on product management, health tech, and UX design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="#top" class="logo">SL</a>
+    <nav>
+      <a href="about.html">About</a>
+      <a href="#work">Projects</a>
+      <a href="leadership.html">Leadership</a>
+      <a href="files/resume.pdf"
+         class="nav-resume" target="_blank"
+         rel="noopener noreferrer">Resume ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">
+        <span>Informatics @ University of Washington</span>
+        <span>Incoming Solution Consultant Intern @ DocuSign</span>
+      </p>
+
+      <h1>Hi, I'm <span class="nowrap">Savannah Lee!</span></h1>
+
+      <p class="lede">
+        I love meeting new people, getting creative,
+        and building things that make a difference.
+      </p>
+
+      <div class="cta-row">
+        <a href="#work" class="btn primary">Explore my work</a>
+      </div>
+
+      <a href="#work" class="scroll-cue"
+         aria-label="Scroll to my work">
+        <span class="arrow">↓</span>
+      </a>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="work" class="section">
+      <h2>Selected Projects</h2>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="product">Product</button>
+        <button class="filter" data-filter="design">Design</button>
+        <button class="filter" data-filter="code">Code</button>
+      </div>
+
+      <div class="cards">
+
+        <!-- GroundWorkAI -->
+        <a class="card card-clickable"
+           href="projects/groundwork.html"
+           data-tags="product code">
+
+          <div class="card-thumb thumb-1"></div>
+
+          <div class="card-body">
+            <p class="card-meta">DubHacks Hackathon · Oct 2026</p>
+            <h3>GroundWorkAI</h3>
+            <p>
+              An AI-powered platform that detects road and
+              sidewalk damage, helping cities identify,
+              prioritize, and manage infrastructure repairs
+              more efficiently.
+            </p>
+            <p class="stack">
+              React · AI/ML · Frontend Development
+            </p>
+            <span class="card-link">Learn More →</span>
+          </div>
+        </a>
+
+        <!-- 3D Room Planner -->
+        <a class="card card-clickable"
+           href="projects/room-planner.html"
+           data-tags="product design">
+
+          <div class="card-thumb thumb-2"></div>
+
+          <div class="card-body">
+            <p class="card-meta">AIC Project Cycle · Fall 2026</p>
+            <h3>3D Room Planner</h3>
+            <p>
+              An interactive design tool that transforms
+              2D floor plans into customizable 3D spaces,
+              making it easier to visualize and personalize
+              rooms before purchasing furniture.
+            </p>
+            <p class="stack">
+              AI · Product Design · Web Development
+            </p>
+            <span class="card-link">Learn More →</span>
+          </div>
+        </a>
+
+        <!-- HRIS -->
+        <a class="card card-clickable"
+           href="projects/hris.html"
+           data-tags="product design">
+
+          <div class="card-thumb thumb-3"></div>
+
+          <div class="card-body">
+            <p class="card-meta">INFO 380 · Spring 2026</p>
+            <h3>Global Retail United HRIS</h3>
+            <p>
+              A proposed human resources information system
+              designed to improve employee experiences,
+              streamline HR processes, and support a global
+              workforce across 50+ countries.
+            </p>
+            <p class="stack">
+              Product Management · User Research · Strategy
+            </p>
+            <span class="card-link">Learn More →</span>
+          </div>
+        </a>
+
+        <!-- Volo -->
+        <a class="card card-clickable"
+           href="projects/volo.html"
+           data-tags="code">
+
+          <div class="card-thumb thumb-4"></div>
+
+          <div class="card-body">
+            <p class="card-meta">INFO 340 · Fall 2026</p>
+            <h3>Volo</h3>
+            <p>
+              A volunteer management platform that simplifies
+              finding, signing up for, and coordinating
+              volunteer shifts while prioritizing accessibility
+              and ease of use.
+            </p>
+            <p class="stack">
+              React · Accessibility · Web Development
+            </p>
+            <span class="card-link">Learn More →</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- LEADERSHIP PREVIEW -->
+    <section id="leadership" class="section">
+      <h2>Beyond the Classroom</h2>
+
+      <p class="lede">
+        Some of the communities I've been part of and
+        the initiatives I've helped bring to life.
+      </p>
+
+      <div class="stats leadership-preview">
+
+        <div class="stat">
+          <span class="stat-num">300+</span>
+          <span class="stat-label">STEM Academy members</span>
+        </div>
+
+        <div class="stat">
+          <span class="stat-num">8</span>
+          <span class="stat-label">Elementary school partnerships</span>
+        </div>
+
+      </div>
+
+      <a class="card-link" href="leadership.html">
+        Explore my leadership experiences →
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contact">
+
+    <h2 class="footer-thanks">Let's connect!</h2>
+
+    <p class="footer-description">
+      I'm always happy to meet new people, talk about cool
+      projects, or just grab a coffee. Feel free to reach out!
+    </p>
+
+    <div class="footer-links">
+
+      <a href="mailto:savannahlee3177@gmail.com"
+        class="btn primary">
+        Email me
+      </a>
+
+      <a href="https://www.linkedin.com/in/slee3177/"
+        class="btn ghost"
+        target="_blank"
+        rel="noopener noreferrer">
+        LinkedIn ↗
+      </a>
+
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

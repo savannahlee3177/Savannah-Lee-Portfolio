@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GroundWork AI | Savannah Lee</title>
+  <meta name="description" content="An AI-powered platform for identifying and prioritizing infrastructure repairs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+
+<body>
+  <header class="nav">
+    <a href="../index.html" class="logo">SL</a>
+    <nav>
+      <a href="../about.html">About</a>
+      <a href="../index.html#work" class="current">Work</a>
+      <a href="../experience.html">Experience</a>
+      <a href="../about.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="detail">
+      <a href="../index.html#work" class="back-link">← Back to Work</a>
+
+      <!-- Project Introduction -->
+      <header class="detail-header">
+        <p class="eyebrow">DubHacks Hackathon · October 2026</p>
+        <h1>GroundWork AI</h1>
+        <p class="detail-lede">
+          An AI-powered platform that detects road and sidewalk
+          damage, helping cities identify, prioritize, and manage
+          infrastructure repairs more efficiently.
+        </p>
+      </header>
+
+      <!-- Project Overview -->
+      <dl class="facts">
+        <div>
+          <dt>My role</dt>
+          <dd>Lead Frontend Developer</dd>
+        </div>
+        <div>
+          <dt>Team</dt>
+          <dd>Cross-functional hackathon team</dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>October 2026</dd>
+        </div>
+        <div>
+          <dt>Tools</dt>
+          <dd>React · Vite · React Leaflet · CSS</dd>
+        </div>
+      </dl>
+
+      <!-- Project Cover -->
+      <figure class="detail-hero">
+        <img
+          class="thumb-1-img"
+          src="../img/groundwork.png"
+          alt="GroundWork AI interactive infrastructure dashboard"
+        />
+      </figure>
+
+      <!-- The Problem -->
+      <section class="detail-section">
+        <h2>The Problem</h2>
+        <p>
+          Cities are responsible for maintaining thousands of roads
+          and sidewalks, but identifying damage often relies on
+          manual inspections and reports from residents. These
+          processes can be time-consuming and make it difficult
+          to identify which repairs should be prioritized.
+        </p>
+        <p>
+          Potholes, sidewalk cracks, and other infrastructure
+          issues can create safety and accessibility concerns
+          for drivers, pedestrians, and people with mobility
+          limitations.
+        </p>
+        <p>
+          Our goal was to use AI to make
+          infrastructure monitoring more proactive, efficient,
+          and accessible for municipal maintenance teams.
+        </p>
+      </section>
+
+      <!-- My Contributions -->
+      <section class="detail-section">
+        <h2>My Contributions</h2>
+        <ul class="detail-list">
+          <li>
+            Led frontend development using React and Vite,
+            building an interactive dashboard for reviewing
+            infrastructure issues.
+          </li>
+          <li>
+            Integrated React Leaflet to display geolocated
+            road and sidewalk damage on an interactive map.
+          </li>
+          <li>
+            Developed filtering and search functionality to
+            help users navigate infrastructure reports.
+          </li>
+          <li>
+            Designed color-coded map markers and issue cards
+            to communicate repair priorities and relevant
+            maintenance information.
+          </li>
+          <li>
+            Collaborated with backend and machine learning
+            developers to connect AI-generated detections
+            with the frontend interface.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Process -->
+      <section class="detail-section">
+        <h2>Our Process</h2>
+
+        <ol class="process-list">
+          <li class="process-step">
+            <span class="process-num">01</span>
+            <div>
+              <h3>Identifying the Problem</h3>
+              <p>
+                We explored challenges in infrastructure
+                maintenance and identified an opportunity
+                to use AI to reduce reliance on manual
+                inspections and reactive reporting.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <span class="process-num">02</span>
+            <div>
+              <h3>Building the Detection System</h3>
+              <p>
+                Our team used Mapillary street-level imagery
+                and a YOLO11 model fine-tuned on the RDD2022
+                dataset to identify infrastructure damage.
+                A FastAPI backend connected detection results
+                to the application, with SQLite used to store
+                issues and review decisions.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <span class="process-num">03</span>
+            <div>
+              <h3>Developing the Dashboard</h3>
+              <p>
+                I focused on translating detection data into
+                an intuitive visual interface. I built an
+                interactive map, issue cards, and filtering
+                tools to help users understand and navigate
+                infrastructure reports.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step">
+            <span class="process-num">04</span>
+            <div>
+              <h3>Integrating Our Work</h3>
+              <p>
+                We brought together the frontend, backend,
+                and machine learning components into a
+                working prototype that demonstrated how
+                automated infrastructure detection could
+                support municipal maintenance workflows.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Key Decisions -->
+      <section class="detail-section">
+        <h2>Key Design Decisions</h2>
+
+        <div class="decision">
+          <h3>Making the Map the Main Interface</h3>
+          <p>
+            Because infrastructure damage is location-based,
+            we centered the dashboard around an interactive
+            map rather than relying solely on a list of reports.
+            This allows users to understand where issues are
+            located in relation to one another.
+          </p>
+        </div>
+
+        <div class="decision">
+          <h3>Making Priorities Easy to Understand</h3>
+          <p>
+            I used color-coded markers and clear priority
+            labels to help users distinguish between critical,
+            high, medium, and low-priority issues without
+            having to open every individual report.
+          </p>
+        </div>
+
+        <div class="decision">
+          <h3>Turning AI Detections into Actionable Information</h3>
+          <p>
+            Rather than simply displaying detected damage,
+            we designed the platform around a maintenance
+            workflow that includes reviewing issues,
+            tracking their status, and supporting future
+            repair decisions.
+          </p>
+        </div>
+      </section>
+
+      <!-- Key Features -->
+      <section class="detail-section">
+        <h2>Key Features</h2>
+
+        <div class="deliverables">
+          <div class="deliverable-card">
+            <span class="deliverable-num">01</span>
+            <h3>AI-Powered Damage Detection</h3>
+            <p>
+              Uses computer vision to identify road and
+              sidewalk damage from street-level imagery.
+            </p>
+          </div>
+
+          <div class="deliverable-card">
+            <span class="deliverable-num">02</span>
+            <h3>Interactive Infrastructure Map</h3>
+            <p>
+              Displays geolocated infrastructure issues
+              through an interactive map with color-coded
+              priority markers.
+            </p>
+          </div>
+
+          <div class="deliverable-card">
+            <span class="deliverable-num">03</span>
+            <h3>Dynamic Search &amp; Filtering</h3>
+            <p>
+              Helps users narrow down infrastructure reports
+              by relevant criteria and locate specific issues.
+            </p>
+          </div>
+
+          <div class="deliverable-card">
+            <span class="deliverable-num">04</span>
+            <h3>Issue Management</h3>
+            <p>
+              Organizes detected damage into individual
+              reports with location, priority, review,
+              and work order information.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Optional Project Screenshots -->
+      <!--
+      <section class="detail-section">
+        <h2>A Closer Look</h2>
+        <div class="gallery">
+          <figure>
+            <img src="../img/groundwork-map.jpg"
+                 alt="Interactive infrastructure map" />
+            <figcaption>Interactive infrastructure map</figcaption>
+          </figure>
+
+          <figure>
+            <img src="../img/groundwork-filters.jpg"
+                 alt="Dashboard filtering tools" />
+            <figcaption>Search and filtering functionality</figcaption>
+          </figure>
+
+          <figure>
+            <img src="../img/groundwork-issues.jpg"
+                 alt="Infrastructure issue details" />
+            <figcaption>Individual infrastructure reports</figcaption>
+          </figure>
+        </div>
+      </section>
+      -->
+
+      <!-- Outcome -->
+      <section class="detail-section">
+        <h2>Outcome</h2>
+        <p>
+          Our team developed a working prototype that brought
+          together computer vision, geospatial data, and an
+          interactive dashboard to demonstrate a more proactive
+          approach to infrastructure maintenance.
+        </p>
+        <p>
+          GroundWork AI demonstrates how artificial intelligence
+          can support cities in identifying infrastructure
+          issues and making more informed maintenance decisions,
+          while keeping the information accessible to the
+          people responsible for reviewing it.
+        </p>
+      </section>
+
+      <!-- Reflection -->
+      <section class="detail-section">
+        <h2>What I Learned</h2>
+        <p>
+          GroundWork AI gave me the opportunity to work with
+          technologies I had never used before while building
+          a product under a tight deadline. I gained experience
+          working with mapping libraries, APIs, and data coming
+          from a machine learning model.
+        </p>
+        <p>
+          One of my biggest takeaways was the importance of
+          communication between frontend and backend developers.
+          Building a useful interface meant understanding not
+          only what users needed to see, but also how the data
+          was being generated and delivered.
+        </p>
+        <p>
+          This experience strengthened my interest in building
+          products that combine technical problem-solving with
+          thoughtful, user-centered design.
+        </p>
+      </section>
+
+      <!-- Optional Project Link -->
+      <!--
+      <div class="cta-row">
+        <a href="YOUR_PROJECT_URL"
+           class="btn primary"
+           target="_blank"
+           rel="noopener noreferrer">
+          View Project ↗
+        </a>
+      </div>
+      -->
+
+      <a href="../index.html#work" class="back-link bottom">
+        ← Back to Work
+      </a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-thanks">
+      Thanks for reading! Please
+      <a href="../about.html#contact">reach out</a> anytime.
+    </p>
+    <p class="copyright">© <span id="year"></span> Savannah Lee</p>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
