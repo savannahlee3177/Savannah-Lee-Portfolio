@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savannah Lee | Product, Health Tech, Design</title>
+  <meta name="description" content="Savannah Lee, Informatics student at the University of Washington focused on product management, health tech, and UX design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="logo">SL</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">Informatics @ University of Washington</p>
+      <h1>Hi, I'm Savannah. I build products that make health and everyday tech feel <em>human</em>.</h1>
+      <p class="lede">I'm a data science focused Informatics student working toward product management, with a soft spot for health tech and UI/UX design.</p>
+      <div class="cta-row">
+        <a href="#work" class="btn primary">See my work</a>
+        <a href="assets/Savannah-Lee-Resume.pdf" class="btn ghost" target="_blank">Resume</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div>
+          <p>I started out drawn to nursing, then realized I wanted to shape the tools patients and clinicians use every day. That's what brought me to Informatics at UW, where I focus on data science and product.</p>
+          <p>I've been founding and leading things since high school, from a tutoring program to a STEM club. Six years of competitive skating taught me to keep going when things get hard and to aim high.</p>
+          <p>Right now I'm Creative Director for IUGA, and I'm heading to DocuSign as a Solution Consultant Intern.</p>
+        </div>
+        <ul class="tags">
+          <li>Product Management</li>
+          <li>Health Tech</li>
+          <li>UI/UX Design</li>
+          <li>Data Science</li>
+          <li>Python</li>
+          <li>Java</li>
+          <li>React</li>
+          <li>Figma</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <h2>Selected Work</h2>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="product">Product</button>
+        <button class="filter" data-filter="design">Design</button>
+        <button class="filter" data-filter="code">Code</button>
+      </div>
+
+      <div class="cards">
+        <article class="card" data-tags="product code">
+          <div class="card-thumb thumb-1"></div>
+          <div class="card-body">
+            <p class="card-meta">AI Student Club · 2026</p>
+            <h3>CycleWise</h3>
+            <p>An AI-powered self-management app for people with chronic illness. Conversational logging, pattern detection, and LLM-generated insights.</p>
+            <p class="stack">React · FastAPI · scikit-learn · Claude API · Firebase</p>
+            <a href="#" class="card-link">Case study →</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="product design">
+          <div class="card-thumb thumb-2"></div>
+          <div class="card-body">
+            <p class="card-meta">INFO 380 · Spring 2026</p>
+            <h3>Equality-Driven HRIS</h3>
+            <p>Designed an HR information system for a fictional global retailer, from stakeholder analysis and user stories to a deployed prototype.</p>
+            <p class="stack">Stakeholder research · Epics & user stories · Prototype</p>
+            <a href="#" class="card-link">Case study →</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="product design">
+          <div class="card-thumb thumb-3"></div>
+          <div class="card-body">
+            <p class="card-meta">BCG X Course</p>
+            <h3>Thread</h3>
+            <p>A Gen Z retail digital venture with an outfit builder, loyalty mechanics, and gamified engagement, pitched in a 12-slide deck.</p>
+            <p class="stack">Venture strategy · Pitch deck · Feature design</p>
+            <a href="#" class="card-link">Case study →</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="code">
+          <div class="card-thumb thumb-4"></div>
+          <div class="card-body">
+            <p class="card-meta">CSE 123</p>
+            <h3>ML Classification Tree</h3>
+            <p>A Java classifier built on a decision tree, plus a BST collection manager and a mini version-control system.</p>
+            <p class="stack">Java · Data structures · Recursion</p>
+            <a href="#" class="card-link">View code →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">Summer 2027</span>
+          <div>
+            <h3>Solution Consultant Intern · DocuSign</h3>
+            <p>Incoming.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Present</span>
+          <div>
+            <h3>Creative Director · IUGA</h3>
+            <p>Lead the creative committee, merch, design initiatives, and brand standards for the Informatics Undergraduate Association.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">Present</span>
+          <div>
+            <h3>Sales Associate · Urban Outfitters</h3>
+            <p>Front-line retail, styling, and customer experience.</p>
+          </div>
+        </li>
+        <li>
+          <span class="when">High School</span>
+          <div>
+            <h3>Founder · Tutoring Program & STEM Club</h3>
+            <p>Started and ran both organizations.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2>Let's talk</h2>
+      <p>Open to PM, health tech, and design conversations.</p>
+      <div class="cta-row">
+        <a href="mailto:you@uw.edu" class="btn primary">Email me</a>
+        <a href="https://www.linkedin.com/in/your-handle" class="btn ghost" target="_blank">LinkedIn</a>
+        <a href="https://github.com/savannahlee3177" class="btn ghost" target="_blank">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Savannah Lee</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
