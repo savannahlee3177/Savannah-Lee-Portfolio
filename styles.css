@@ -843,11 +843,12 @@ a.card-clickable:hover .card-link {
 ======================================== */
 
 .hobby-section {
-  padding: 2.75rem 0 3.5rem;
+  padding: 0.5rem 0 3.5rem;
   margin: 0;
-  border-top: 1px solid var(--line);
+  border-top: none;
   overflow: visible;
 }
+
 
 .hobby-section h2 {
   font-size: 2rem;
@@ -1969,7 +1970,7 @@ button:focus-visible {
   }
 
   .story-section {
-    padding: 2rem 0 2.5rem;
+    padding: 2rem 0 1.25rem;
   }
 
   .story-header {
@@ -2006,7 +2007,7 @@ button:focus-visible {
   }
 
   .hobby-section {
-    padding: 2rem 0 2.75rem;
+    padding: 0.5rem 0 2.75rem;
   }
 
   .hobby-section h2 {
@@ -2206,6 +2207,957 @@ button:focus-visible {
 
   .reveal {
     opacity: 1;
+    transform: none;
+  }
+
+}
+
+
+/* ========================================
+   CASE STUDY PAGES
+======================================== */
+
+.case-study-page .case-study {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.75rem 2rem 0;
+  box-sizing: border-box;
+}
+
+.case-study-page .case-study * {
+  box-sizing: border-box;
+}
+
+/* ========================================
+   BACK LINK
+======================================== */
+
+.case-back {
+  display: inline-flex;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 400;
+  text-decoration: none;
+  margin-bottom: 3rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.case-back:hover {
+  color: var(--deep-blue);
+  transform: translateX(-4px);
+}
+
+/* ========================================
+   PROJECT HERO
+======================================== */
+
+.case-hero {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 0 2.5rem;
+  border: none;
+}
+
+.case-eyebrow {
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dusty-blue-deep);
+  margin: 0 0 1.25rem;
+}
+
+.case-hero h1 {
+  max-width: 850px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(2.8rem, 5.5vw, 4.5rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  color: var(--deep-blue);
+  margin: 0 0 1.25rem;
+}
+
+.case-subtitle {
+  max-width: 720px;
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ========================================
+   PROJECT IMAGES
+======================================== */
+
+.case-cover {
+  width: 100%;
+  margin: 0 auto 2.75rem;
+}
+
+.case-image {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto 4rem;
+}
+
+.case-study figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.case-study figcaption {
+  max-width: 800px;
+  margin: 0.85rem auto 0;
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ========================================
+   IMAGE PLACEHOLDERS
+======================================== */
+
+.case-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 2rem;
+  background: #E1E6DA;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.case-placeholder::before {
+  content: "+";
+  font-family: "Inter", sans-serif;
+  font-size: 1.75rem;
+  font-weight: 300;
+  color: var(--deep-blue);
+  opacity: 0.4;
+}
+
+.case-placeholder span {
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--deep-blue);
+  opacity: 0.7;
+}
+
+.case-placeholder.sage {
+  background: #E1E6DA;
+}
+
+.case-placeholder.sand {
+  background: #E9DFD0;
+}
+
+.case-placeholder.rose {
+  background: #EADADA;
+}
+
+.case-placeholder.wide {
+  aspect-ratio: 16 / 9;
+}
+
+.case-cover .case-placeholder {
+  aspect-ratio: 16 / 8;
+}
+
+/* ========================================
+   PROJECT METADATA
+======================================== */
+
+.case-meta {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr 1.8fr;
+  align-items: start;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto 3.5rem;
+  padding: 1.75rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.case-meta-item {
+  min-width: 0;
+}
+
+.case-meta-item h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 0.6rem;
+}
+
+.case-meta-item p {
+  font-family: "Inter", sans-serif;
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--deep-blue);
+  margin: 0;
+}
+
+/* ========================================
+   SECTION LABELS
+======================================== */
+
+.case-label {
+  font-family: "Inter", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dusty-blue-deep);
+  margin: 0 0 0.8rem;
+}
+
+/* ========================================
+   PROBLEM AND SOLUTION OVERVIEW
+======================================== */
+
+.case-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3.5rem;
+  max-width: 900px;
+  margin: 0 auto 4.5rem;
+  padding: 0 0 2.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.case-overview-item {
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+
+.case-overview-item h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.5rem, 2.5vw, 1.9rem);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--deep-blue);
+  margin: 0 0 1rem;
+}
+
+.case-overview-item p:not(.case-label) {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--deep-blue);
+  margin: 0;
+}
+
+/* ========================================
+   MAIN CASE STUDY SECTIONS
+======================================== */
+
+.case-section {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 0 3.5rem;
+  border: none;
+}
+
+.case-section h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.85rem, 3.5vw, 2.5rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: var(--deep-blue);
+  margin: 0 0 1.35rem;
+}
+
+.case-section h3 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--deep-blue);
+  margin: 2rem 0 0.75rem;
+}
+
+.case-section p:not(.case-label) {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.85;
+  color: var(--deep-blue);
+  margin: 0 0 1.15rem;
+}
+
+.case-section p:last-child {
+  margin-bottom: 0;
+}
+
+.case-section a {
+  color: var(--dusty-blue-deep);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color 0.2s ease;
+}
+
+.case-section a:hover {
+  color: var(--rose-deep);
+}
+
+/* ========================================
+   SIDE-BY-SIDE PHOTO GRID
+======================================== */
+
+.case-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto 4rem;
+}
+
+.case-photo-grid figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.case-photo-grid img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* Use this class for screenshots
+   that should not be cropped */
+
+.case-photo-grid img.contain {
+  object-fit: contain;
+  background: var(--card);
+}
+
+/* Optional three-photo layout */
+
+.case-photo-grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* ========================================
+   OPPORTUNITY STATEMENT
+======================================== */
+
+.case-question {
+  max-width: 900px;
+  margin: 0 auto 4rem;
+  padding: 3.5rem 2.5rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+}
+
+.case-question .case-label {
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.case-question h2 {
+  max-width: 780px;
+  margin: 0 auto;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.9rem, 3.8vw, 2.8rem);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+  color: var(--dusty-blue-deep);
+}
+
+/* Alternative opportunity layout */
+
+.case-opportunity {
+  max-width: 780px;
+  margin: 0 auto 3.5rem;
+  padding: 1.5rem 0 1.5rem 1.75rem;
+  border: none;
+  border-left: 3px solid var(--sage);
+}
+
+.case-opportunity h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--deep-blue);
+  margin: 0;
+}
+
+/* ========================================
+   ALTERNATING TEXT AND IMAGE SECTIONS
+======================================== */
+
+.case-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 3.5rem;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto 4.5rem;
+}
+
+.case-split-content {
+  min-width: 0;
+}
+
+.case-split-content h3 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.6rem, 3vw, 2.15rem);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--deep-blue);
+  margin: 0 0 1.15rem;
+}
+
+.case-split-content p:not(.case-label) {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--deep-blue);
+  margin: 0 0 1rem;
+}
+
+.case-split-content p:last-child {
+  margin-bottom: 0;
+}
+
+.case-split figure {
+  min-width: 0;
+  margin: 0;
+}
+
+/* Reverse the image and text */
+
+.case-split.reverse figure {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.case-split.reverse .case-split-content {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+/* ========================================
+   GROUNDWORK AI PRIORITY LEGEND
+======================================== */
+
+.case-priorities {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 2rem;
+  margin: 1.75rem 0;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.case-priority {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--deep-blue);
+}
+
+.priority-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.priority-dot.critical {
+  background: #df4e30;
+}
+
+.priority-dot.high {
+  background: #df862c;
+}
+
+.priority-dot.medium {
+  background: #999b35;
+}
+
+.priority-dot.low {
+  background: #3b8558;
+}
+
+/* ========================================
+   IMPACT STATISTICS
+   For leadership and experience pages
+======================================== */
+
+.case-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto 4rem;
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+}
+
+.case-impact-grid.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.case-impact-item strong {
+  display: block;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+  color: var(--dusty-blue-deep);
+  margin: 0 0 0.65rem;
+}
+
+.case-impact-item p {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ========================================
+   PROJECT LINKS
+======================================== */
+
+.case-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+
+.case-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--dusty-blue-deep);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--dusty-blue-deep);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.case-links a:hover {
+  background: var(--dusty-blue-deep);
+  color: var(--ivory);
+}
+
+/* ========================================
+   REFLECTION AND LESSONS LEARNED
+======================================== */
+
+.case-reflection {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+  border-top: 1px solid var(--line);
+}
+
+.case-reflection h3 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--dusty-blue-deep);
+  margin: 2rem 0 0.75rem;
+}
+
+/* ========================================
+   PREVIOUS AND NEXT PROJECT NAVIGATION
+======================================== */
+
+.case-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2.5rem 0 4rem;
+  border-top: 1px solid var(--line);
+}
+
+.case-nav-link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+  color: var(--deep-blue);
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.case-nav-link span {
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.case-nav-link strong {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--deep-blue);
+}
+
+.case-nav-link:hover {
+  transform: translateX(-3px);
+}
+
+.case-nav-link:hover span,
+.case-nav-link:hover strong {
+  color: var(--rose-deep);
+}
+
+.case-next {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.case-next:hover {
+  transform: translateX(3px);
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.case-study-page .site-footer {
+  margin-top: 0;
+}
+
+/* ========================================
+   TABLET RESPONSIVENESS
+======================================== */
+
+@media (max-width: 900px) {
+
+  .case-study-page .case-study {
+    padding: 2.5rem 1.75rem 0;
+  }
+
+  .case-hero h1 {
+    font-size: clamp(2.75rem, 6vw, 3.75rem);
+  }
+
+  .case-meta {
+    gap: 1.5rem;
+  }
+
+  .case-overview-grid {
+    gap: 2.5rem;
+  }
+
+  .case-split {
+    gap: 2rem;
+  }
+
+  .case-split-content h3 {
+    font-size: 1.75rem;
+  }
+
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 720px) {
+
+  .case-study-page .case-study {
+    padding: 1.75rem 1.25rem 0;
+  }
+
+  .case-back {
+    margin-bottom: 2rem;
+    font-size: 0.8rem;
+  }
+
+  .case-hero {
+    padding-bottom: 1.75rem;
+  }
+
+  .case-eyebrow {
+    font-size: 0.7rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .case-hero h1 {
+    font-size: clamp(2.25rem, 7vw, 3rem);
+    line-height: 1.15;
+    margin-bottom: 1rem;
+  }
+
+  .case-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .case-cover {
+    margin-bottom: 2rem;
+  }
+
+  .case-cover .case-placeholder {
+    aspect-ratio: 16 / 10;
+  }
+
+  .case-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 1.25rem;
+    padding: 1.5rem 0;
+    margin-bottom: 2.5rem;
+  }
+
+  .case-meta-item h2 {
+    font-size: 0.65rem;
+  }
+
+  .case-meta-item p {
+    font-size: 0.82rem;
+  }
+
+  .case-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    padding-bottom: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .case-overview-item h2 {
+    font-size: 1.65rem;
+  }
+
+  .case-label {
+    font-size: 0.68rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .case-section {
+    padding-bottom: 2.5rem;
+  }
+
+  .case-section h2 {
+    font-size: 1.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .case-section h3 {
+    font-size: 1.25rem;
+    margin-top: 1.5rem;
+  }
+
+  .case-section p:not(.case-label),
+  .case-overview-item p:not(.case-label),
+  .case-split-content p:not(.case-label) {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  .case-image,
+  .case-photo-grid {
+    margin-bottom: 2.75rem;
+  }
+
+  .case-photo-grid {
+    gap: 1rem;
+  }
+
+  .case-photo-grid.three {
+    grid-template-columns: 1fr;
+  }
+
+  .case-placeholder {
+    padding: 1rem;
+  }
+
+  .case-placeholder span {
+    font-size: 0.7rem;
+  }
+
+  .case-placeholder::before {
+    font-size: 1.4rem;
+  }
+
+  .case-study figcaption {
+    font-size: 0.72rem;
+    margin-top: 0.65rem;
+  }
+
+  .case-question {
+    padding: 2.25rem 0.5rem;
+    margin-bottom: 2.75rem;
+  }
+
+  .case-question h2 {
+    font-size: 1.75rem;
+    line-height: 1.45;
+  }
+
+  .case-opportunity {
+    padding: 1.25rem 0 1.25rem 1rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .case-opportunity h2 {
+    font-size: 1.5rem;
+  }
+
+  .case-split {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .case-split.reverse figure,
+  .case-split.reverse .case-split-content {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .case-split-content h3 {
+    font-size: 1.65rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .case-priorities {
+    gap: 1rem 1.5rem;
+    margin: 1.5rem 0;
+    padding: 1rem 0;
+  }
+
+  .case-priority {
+    font-size: 0.8rem;
+  }
+
+  .case-impact-grid {
+    gap: 1rem;
+    padding: 1.75rem 0;
+    margin-bottom: 2.75rem;
+  }
+
+  .case-impact-item strong {
+    font-size: 2.25rem;
+  }
+
+  .case-impact-item p {
+    font-size: 0.75rem;
+  }
+
+  .case-reflection {
+    padding-top: 2rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .case-reflection h3 {
+    font-size: 1.25rem;
+    margin-top: 1.5rem;
+  }
+
+  .case-navigation {
+    padding: 1.75rem 0 2.75rem;
+    gap: 1rem;
+  }
+
+  .case-nav-link strong {
+    font-size: 1.1rem;
+  }
+
+  .case-nav-link span {
+    font-size: 0.7rem;
+  }
+
+}
+
+/* ========================================
+   SMALL MOBILE SCREENS
+======================================== */
+
+@media (max-width: 480px) {
+
+  .case-photo-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .case-hero h1 {
+    font-size: 2.35rem;
+  }
+
+  .case-impact-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .case-impact-grid.two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .case-impact-item strong {
+    font-size: 2.5rem;
+  }
+
+  .case-question h2 {
+    font-size: 1.65rem;
+  }
+
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.case-study a:focus-visible {
+  outline: 2px solid var(--dusty-blue-deep);
+  outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .case-study a {
+    transition: none;
+  }
+
+  .case-study a:hover {
     transform: none;
   }
 
