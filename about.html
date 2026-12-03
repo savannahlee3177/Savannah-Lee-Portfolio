@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,26 +7,195 @@
 
   <title>About | Savannah Lee</title>
 
-  <meta name="description" content="Savannah Lee, Informatics student at the University of Washington focused on product management, health tech, and UX design." />
+  <meta name="description" content="Savannah Lee, Informatics student at the University of Washington interested in product management, technology, and design." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" type="image/png" href="img/favicon.png" />
+
+  <style>
+    /* MY STORY SECTION */
+
+    .story-section {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2.5rem 0 3rem;
+    }
+
+    .story-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .story-header h2 {
+      margin: 0;
+      color: var(--deep-blue, #2F4357);
+    }
+
+    .story-header p {
+      margin: 0;
+      color: var(--muted, #5A6B7A);
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+
+    /* STORY LENGTH BUTTONS */
+
+    .story-tabs {
+      display: flex;
+      gap: 1.75rem;
+      border-bottom: 1px solid var(--line, #ddd5ca);
+      margin-bottom: 1.75rem;
+    }
+
+    .story-tab {
+      background: none;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      padding: 0.75rem 0;
+      font: inherit;
+      font-size: 0.95rem;
+      color: var(--muted, #5A6B7A);
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    .story-tab:hover {
+      color: var(--deep-blue, #2F4357);
+    }
+
+    .story-tab.active {
+      color: var(--deep-blue, #2F4357);
+      border-bottom-color: var(--dusty-blue, #6D8CA6);
+      font-weight: 600;
+    }
+
+    .story-tab:focus-visible {
+      outline: 2px solid #4A6680;
+      outline-offset: 4px;
+    }
+
+    /* STORY CONTENT */
+
+    .story-content {
+      animation: story-fade 0.3s ease;
+    }
+
+    .story-content[hidden] {
+      display: none !important;
+    }
+
+    .story-content p {
+      line-height: 1.85;
+      margin: 0 0 1.15rem;
+    }
+
+    .story-content p:last-child {
+      margin-bottom: 0;
+    }
+
+    .story-chapter {
+      margin-bottom: 2.5rem;
+    }
+
+    .story-chapter:last-child {
+      margin-bottom: 0;
+    }
+
+    .story-chapter h3 {
+      font-size: 1.45rem;
+      margin: 0 0 1rem;
+      color: var(--deep-blue, #2F4357);
+    }
+
+    /* LINKS WITHIN STORY */
+
+    .story-content a {
+      color: var(--dusty-blue-deep, #4A6680);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .story-content a:hover {
+      color: var(--rose-deep, #9C5B5B);
+    }
+
+    /* STORY TRANSITION */
+
+    @keyframes story-fade {
+      from {
+        opacity: 0;
+        transform: translateY(4px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .story-content {
+        animation: none;
+      }
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 720px) {
+      .story-section {
+        padding: 2rem 0;
+      }
+
+      .story-tabs {
+        gap: 1.25rem;
+      }
+
+      .story-tab {
+        font-size: 0.85rem;
+      }
+
+      .story-chapter h3 {
+        font-size: 1.3rem;
+      }
+
+      .story-chapter {
+        margin-bottom: 2rem;
+      }
+    }
+  </style>
+
 </head>
 
 <body class="about-page">
 
   <!-- NAVIGATION -->
+
   <header class="nav">
+
     <a href="index.html" class="logo">SL</a>
 
-    <nav>
-      <a href="about.html" class="current" aria-current="page">About</a>
+    <nav aria-label="Main navigation">
+
+      <a href="about.html"
+         class="current"
+         aria-current="page">
+        About
+      </a>
+
       <a href="index.html#work">Projects</a>
-      <a href="leadership.html">Leadership</a>
+
+      <a href="leadership.html">Experience</a>
 
       <a href="files/resume.pdf"
          class="nav-resume"
@@ -33,51 +203,48 @@
          rel="noopener noreferrer">
         Resume ↗
       </a>
+
     </nav>
+
   </header>
+
 
   <main>
 
     <!-- ABOUT ME -->
+
     <section class="page-intro about-intro">
 
       <div class="about-grid with-photo">
 
         <figure class="portrait">
-          <img src="img/headshot.JPG" alt="Photo of Savannah Lee">
+
+          <img src="img/headshot.JPG"
+               alt="Photo of Savannah Lee">
+
         </figure>
 
         <div class="about-content">
 
-          <p class="eyebrow">About</p>
+          <p class="eyebrow">A little more about me</p>
 
-          <h1>A little more about me</h1>
+          <h1>Hey, I'm Savannah!</h1>
 
           <p>
-            Hey, I'm Savannah! I'm currently studying
-            Informatics at the University of Washington
-            and love all things tech, design, and psychology.
+            A people person with a love for technology
+            and all things creative.
           </p>
 
           <p>
-            I enjoy getting creative, figuring out how
-            things work, and building things that make
-            people's lives a little easier. I'm always
-            looking for something new to learn or a fun
-            project to work on.
-          </p>
-
-          <p>
-            When I'm not behind my laptop, you'll probably
-            find me at a concert, trying a new food spot,
-            crocheting, or exploring Seattle with friends!
+            Currently studying Informatics at the University
+            of Washington and joining Docusign in Summer 2027!
           </p>
 
           <div class="about-actions">
 
             <a href="mailto:savannahlee3177@gmail.com"
                class="btn primary">
-              Email Me
+              Email me
             </a>
 
             <a href="files/resume.pdf"
@@ -96,27 +263,336 @@
     </section>
 
 
-    <!-- HOBBIES -->
+    <!-- MY STORY -->
+
+    <section class="section story-section" id="my-story">
+
+      <div class="story-header">
+
+        <h2>My Story!</h2>
+
+      </div>
+
+
+      <!-- STORY LENGTH TOGGLE -->
+
+      <div class="story-tabs"
+           role="group"
+           aria-label="Story length">
+
+        <button type="button"
+                class="story-tab active"
+                data-story="short"
+                aria-controls="story-short"
+                aria-pressed="true">
+
+          A Quick Glimpse
+
+        </button>
+
+        <button type="button"
+                class="story-tab"
+                data-story="long"
+                aria-controls="story-long"
+                aria-pressed="false">
+
+          If you have a minute...
+
+        </button>
+
+      </div>
+
+
+      <!-- =====================
+           SHORT VERSION
+           ===================== -->
+
+      <div class="story-content" id="story-short">
+        <h3>Where It All Started</h3>
+        <p>
+          I grew up in Vancouver, WA, as the outgoing, creative
+          kid who never stopped talking (not much has changed
+          since then). Between playing music, helping younger
+          students, and finding ways to get involved in my
+          community, I discovered how much I loved connecting
+          with people and bringing ideas to life.
+        </p>
+
+        <h3>Finding My People</h3>
+        <p>
+          In high school, I got to explore these interests
+          through leading STEM Academy, starting a multilingual
+          tutoring program, and organizing school events.
+          These experiences showed me how rewarding it was to
+          work with different people and turn a simple idea
+          into something that could make a difference.
+        </p>
+
+        <h3>My Journey into Tech</h3>
+        <p>
+          Fast forward to today, I'm studying Informatics at
+          the University of Washington! Along the way, I've
+          developed a love for technology, design, and psychology.
+          Working on projects has made me curious about everything
+          that goes into creating a product, from understanding
+          how people think to designing and building something
+          they can actually use.
+        </p>
+
+        <h3>Soo, what's next?</h3>
+        <p>
+          This curiosity has drawn me toward a career in product
+          management, and I'm super excited to explore the
+          customer-facing side of technology as a Solution
+          Consultant Intern at Docusign in Summer 2027!
+        </p>
+
+        <h3>Life Beyond My Laptop</h3>
+        <p>
+          Instead of talking about all the little things that
+          make me happy, but I think the photos below tell that
+          story a little better!
+        </p>
+
+      </div>
+
+
+      <!-- =====================
+           LONG VERSION
+           ===================== -->
+
+      <div class="story-content" id="story-long" hidden>
+
+
+        <!-- CHAPTER 1: CHILDHOOD -->
+
+        <div class="story-chapter">
+
+          <h3>A little about where it all started</h3>
+
+          <p>
+            I grew up in Vancouver, WA, and was always described
+            as the outgoing, creative kid who never stopped
+            talking (not much has changed since then).
+          </p>
+
+          <p>
+            In elementary school, I was always finding excuses
+            to visit my former teachers and help out with younger
+            students. That's where my love for helping others
+            really started. Around the same time, I discovered
+            the violin, which became a creative outlet for me.
+            I loved how two people could play the exact same
+            piece of music and make it sound completely different.
+            It taught me to think outside the box and look at
+            things from different perspectives.
+          </p>
+
+          <p>
+            Even though I had no idea what I wanted to be when
+            I grew up, I knew I wanted to do something that
+            involved people, creativity, and making a difference.
+          </p>
+
+        </div>
+
+
+        <!-- CHAPTER 2: HIGH SCHOOL -->
+
+        <div class="story-chapter">
+
+          <h3>Finding my people</h3>
+
+          <p>
+            High school was when I started realizing that I
+            could actually do something with my ideas. I joined
+            <a href="leadership/stem-academy.html">STEM Academy</a>
+            and eventually became president of an organization
+            with over 300 members. Between creating science
+            lessons for younger students and working with so
+            many different people, I discovered how much I
+            loved bringing ideas to life.
+          </p>
+
+          <p>
+            That experience also inspired me to start a
+            <a href="leadership/multilingual-tutoring.html">multilingual tutoring program</a>
+            to help younger students whose first language
+            wasn't English.
+          </p>
+
+          <p>
+            I wanted to experience more of high school outside
+            of academics, too, which led me to join
+            <a href="leadership/titan-nation.html">our student section's executive board</a>
+            as the Administrative Liaison. From planning school
+            dances to organizing tailgates and assemblies, I
+            got to meet so many people and be part of some of
+            my favorite high school memories.
+          </p>
+
+          <p>
+            Looking back, I think high school was where I really
+            discovered my love for bringing people together.
+          </p>
+
+        </div>
+
+
+        <!-- CHAPTER 3: COLLEGE -->
+
+        <div class="story-chapter">
+
+          <h3>Finding my way into tech</h3>
+
+          <p>
+            Fast forward to today, I'm studying Informatics at
+            the University of Washington! I was initially drawn
+            to the major because of how many different areas of
+            technology I could explore, especially since I had
+            absolutely no idea what I wanted to specialize in.
+          </p>
+
+          <p>
+            As I took more classes, I became curious about how
+            people think, why they make certain decisions, and
+            how that influences the way they interact with
+            technology. Naturally, I started taking psychology
+            classes alongside my Informatics coursework.
+          </p>
+
+          <p>
+            Things really started clicking when I began working
+            on projects. I loved seeing how everything came
+            together, from throwing ideas around with teammates
+            and designing interfaces to writing code and
+            spending way too much time figuring out why
+            something wasn't working.
+          </p>
+
+          <p>
+            Working on
+            <a href="projects/groundwork.html">GroundWorkAI</a>
+            gave me the chance to see how AI could be used to
+            address everyday problems, while designing a
+            <a href="projects/hris.html">global HR system</a>
+            introduced me to the world of product management
+            and understanding the needs of different stakeholders.
+          </p>
+
+          <p>
+            What fascinated me most wasn't just the technology
+            itself, but everything that went into creating it.
+            Who were we building it for? What problem were we
+            actually solving? How could we make it better?
+          </p>
+
+          <p>
+            It felt like I'd finally found something that brought
+            together all the things I'd enjoyed growing up.
+          </p>
+
+        </div>
+
+
+        <!-- CHAPTER 4: CAREER AND FUTURE -->
+
+        <div class="story-chapter">
+
+          <h3>So, what's next?</h3>
+
+          <p>
+            Somewhere along the way, I developed a particular
+            interest in product management. I love getting to
+            see the bigger picture while still being involved
+            in all the little details that go into creating
+            a product. Getting to work with different people,
+            understand their perspectives, and turn ideas into
+            something real is what excites me most about it.
+          </p>
+
+          <p>
+            I'm also super excited to explore the customer-facing
+            side of technology as a Solution Consultant Intern
+            at Docusign in Summer 2027!
+          </p>
+
+          <p>
+            While I hope to pursue a career in product management,
+            I'm keeping an open mind about where life takes me.
+            There's still so much I want to learn and experience.
+            At the end of the day, I just want to work with good
+            people, keep being creative, and make a positive
+            impact somewhere along the way.
+          </p>
+
+          <p>
+            <em>
+              Turns out, little me wasn't too far off after all.
+            </em>
+          </p>
+
+        </div>
+
+
+        <!-- CHAPTER 5: OUTSIDE OF SCHOOL -->
+
+        <div class="story-chapter">
+
+          <h3>When I'm not behind my laptop...</h3>
+
+          <p>
+            You'll probably find me at a concert, trying a new
+            food spot, planning my next trip, crocheting something
+            I definitely didn't need to start, or spending time
+            with friends and family.
+          </p>
+
+          <p>
+            I'm also a huge fan of capturing little moments.
+            If there's a photobooth nearby, there's a pretty
+            good chance I'm dragging someone into it with me.
+          </p>
+
+          <p>
+            I could keep talking about all the little things
+            that make me happy (remember what I said about
+            never stopping talking?), but I think the photos
+            below tell that story a little better.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================
+         LIFE IN SNAPSHOTS
+         ===================== -->
+
     <section class="section hobby-section">
 
-      <h2>A Glimpse Into My Life</h2>
+      <h2>Life in Snapshots</h2>
 
       <p class="hobby-intro">
         Little pieces of my life that make me happy.
       </p>
 
-      <p class="hobby-hint">
-        Click any photo to see more!
-      </p>
-
       <div class="hobby-grid">
 
+
         <!-- MUSIC -->
+
         <article class="hobby-gallery" data-hobby="music">
 
           <div class="hobby-frame">
+
             <div class="hobby-window">
+
               <div class="hobby-track">
+
                 <div class="hobby-photos">
 
                   <img src="img/hobbies/music-1.jpeg"
@@ -145,7 +621,9 @@
                        loading="lazy">
 
                 </div>
+
               </div>
+
             </div>
 
             <button class="hobby-play"
@@ -153,23 +631,29 @@
                     aria-label="Play music gallery">
               ▶
             </button>
+
           </div>
 
           <h3>Music</h3>
 
           <p>
-            I've played violin, flute, and piccolo since I was five, and I'll never say no to a concert!
+            I've played flute and piccolo since I was five,
+            and I'll never say no to a concert!
           </p>
 
         </article>
 
 
         <!-- TRAVEL & ADVENTURE -->
+
         <article class="hobby-gallery" data-hobby="travel">
 
           <div class="hobby-frame">
+
             <div class="hobby-window">
+
               <div class="hobby-track">
+
                 <div class="hobby-photos">
 
                   <img src="img/hobbies/travel-1.jpeg"
@@ -193,7 +677,9 @@
                        loading="lazy">
 
                 </div>
+
               </div>
+
             </div>
 
             <button class="hobby-play"
@@ -201,24 +687,28 @@
                     aria-label="Play travel gallery">
               ▶
             </button>
+
           </div>
 
           <h3>Travel &amp; Adventure</h3>
 
           <p>
-            Eight countries and counting. I love exploring
-            new places and trying things outside my comfort zone.
+            Eight countries down, a very long bucket list to go!
           </p>
 
         </article>
 
 
         <!-- CITY LIFE -->
+
         <article class="hobby-gallery" data-hobby="city">
 
           <div class="hobby-frame">
+
             <div class="hobby-window">
+
               <div class="hobby-track">
+
                 <div class="hobby-photos">
 
                   <img src="img/hobbies/city-1.jpeg"
@@ -234,7 +724,7 @@
                        loading="lazy">
 
                   <img src="img/hobbies/city-4.jpeg"
-                       alt="Spending time outside with a friend"
+                       alt="Spending time with a friend"
                        loading="lazy">
 
                   <img src="img/hobbies/city-5.jpeg"
@@ -246,7 +736,9 @@
                        loading="lazy">
 
                 </div>
+
               </div>
+
             </div>
 
             <button class="hobby-play"
@@ -254,25 +746,29 @@
                     aria-label="Play city life gallery">
               ▶
             </button>
+
           </div>
 
           <h3>City Life</h3>
 
           <p>
-            Finding new favorite spots, going on spontaneous
-            adventures, and making the most of life in the
-            Pacific Northwest.
+            Always down to try a new food spot, explore Seattle,
+            or make spontaneous plans with friends.
           </p>
 
         </article>
 
 
         <!-- PHOTOBOOTH DIARIES -->
+
         <article class="hobby-gallery" data-hobby="photobooth">
 
           <div class="hobby-frame">
+
             <div class="hobby-window">
+
               <div class="hobby-track">
+
                 <div class="hobby-photos">
 
                   <img src="img/hobbies/photobooth-1.jpeg"
@@ -300,7 +796,9 @@
                        loading="lazy">
 
                 </div>
+
               </div>
+
             </div>
 
             <button class="hobby-play"
@@ -308,13 +806,14 @@
                     aria-label="Play photobooth gallery">
               ▶
             </button>
+
           </div>
 
           <h3>Photobooth Diaries</h3>
 
           <p>
-            I have a little tradition of collecting photobooth
-            strips wherever I go. They're my favorite souvenirs!
+            If there's a photobooth, you can pretty much
+            guarantee I'm getting in it.
           </p>
 
         </article>
@@ -326,7 +825,10 @@
   </main>
 
 
-  <!-- FOOTER -->
+  <!-- =====================
+       FOOTER
+       ===================== -->
+
   <footer class="site-footer" id="contact">
 
     <h2 class="footer-thanks">Let's connect!</h2>
@@ -340,7 +842,7 @@
 
       <a href="mailto:savannahlee3177@gmail.com"
          class="btn primary">
-        Email Me
+        Email me
       </a>
 
       <a href="https://www.linkedin.com/in/slee3177/"
@@ -354,7 +856,55 @@
 
   </footer>
 
+
+  <!-- EXISTING WEBSITE JAVASCRIPT -->
+
   <script src="script.js"></script>
+
+
+  <!-- STORY LENGTH TOGGLE JAVASCRIPT -->
+
+  <script>
+    (() => {
+
+      const story = document.getElementById("my-story");
+
+      const buttons = story.querySelectorAll(".story-tab");
+
+      const panels = story.querySelectorAll(".story-content");
+
+      buttons.forEach((button) => {
+
+        button.addEventListener("click", () => {
+
+          const selectedPanel =
+            button.getAttribute("aria-controls");
+
+          buttons.forEach((otherButton) => {
+
+            const isActive = otherButton === button;
+
+            otherButton.classList.toggle("active", isActive);
+
+            otherButton.setAttribute(
+              "aria-pressed",
+              String(isActive)
+            );
+
+          });
+
+          panels.forEach((panel) => {
+
+            panel.hidden = panel.id !== selectedPanel;
+
+          });
+
+        });
+
+      });
+
+    })();
+  </script>
 
 </body>
 </html>

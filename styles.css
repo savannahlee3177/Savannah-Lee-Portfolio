@@ -1554,3 +1554,400 @@ button:focus-visible {
 .hobby-counter {
   display: none;
 }
+
+/* CONVOBEE PROJECT COVER */
+
+.thumb-5 {
+  background: linear-gradient(
+    135deg,
+    #E8D5A8,
+    #A7B89C
+  );
+}
+
+/* HOMEPAGE EXPERIENCE STATISTICS */
+
+.leadership-preview {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.leadership-preview .stat:nth-child(3) {
+  border-top: 4px solid var(--sandstone);
+}
+
+.leadership-preview .stat:nth-child(4) {
+  border-top: 4px solid var(--dusty-blue);
+}
+
+/* PROJECT CONTRIBUTION HEADINGS */
+
+.detail-section h3 {
+  font-size: 1.15rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.detail-section .stat h3 {
+  margin: 0 0 0.5rem;
+}
+
+@media (max-width: 500px) {
+  .leadership-preview {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ========================================
+   PROFESSIONAL EXPERIENCE
+======================================== */
+
+.leadership-intro {
+  padding-bottom: 2.5rem;
+}
+
+.leadership-intro h1 {
+  margin-bottom: 1.25rem;
+}
+
+.professional-experience {
+  padding: 0 0 3.5rem;
+}
+
+.professional-experience h2 {
+  margin-bottom: 2rem;
+}
+
+.experience-timeline {
+  list-style: none;
+  position: relative;
+  margin: 0 0 0 0.5rem;
+  padding: 0 0 0 2rem;
+  border-left: 2px solid var(--sage);
+}
+
+.experience-item {
+  position: relative;
+  padding: 0 0 2rem;
+  margin-bottom: 1.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.experience-item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.experience-item::before {
+  content: "";
+  position: absolute;
+  top: 0.5rem;
+  left: calc(-2rem - 7px);
+  width: 12px;
+  height: 12px;
+  background: var(--sage);
+  border: 2px solid var(--ivory);
+  border-radius: 50%;
+}
+
+.experience-item:first-child::before {
+  background: var(--dusty-blue);
+}
+
+.experience-item:last-child::before {
+  background: var(--dusty-rose);
+}
+
+.experience-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.experience-heading h3 {
+  font-size: 1.4rem;
+  margin: 0 0 0.25rem;
+  color: var(--deep-blue);
+}
+
+.experience-role {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--dusty-blue-deep);
+  margin: 0;
+}
+
+.experience-date {
+  font-size: 0.8rem;
+  color: var(--muted);
+  white-space: nowrap;
+  padding-top: 0.35rem;
+}
+
+.experience-location {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+}
+
+.experience-description {
+  max-width: 750px;
+  line-height: 1.7;
+  margin: 0.75rem 0;
+}
+
+.experience-skills {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-top: 0.75rem;
+}
+
+/* ========================================
+   LEADERSHIP & COMMUNITY
+======================================== */
+
+.leadership-cards {
+  padding-top: 2.5rem;
+  padding-bottom: 4rem;
+  border-top: 1px solid var(--line);
+}
+
+.leadership-cards h2 {
+  margin-bottom: 0.75rem;
+}
+
+.leadership-description {
+  color: var(--muted);
+  max-width: 650px;
+  margin-bottom: 2rem;
+}
+
+.leadership-cards .cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+  .experience-timeline {
+    padding-left: 1.5rem;
+  }
+
+  .experience-item::before {
+    left: calc(-1.5rem - 7px);
+  }
+
+  .experience-heading {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .experience-date {
+    padding-top: 0;
+  }
+
+  .professional-experience {
+    padding-bottom: 2.5rem;
+  }
+
+  .leadership-cards {
+    padding-top: 2rem;
+  }
+
+  .leadership-cards .cards {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================
+   ABOUT - MY STORY
+   ========================= */
+
+.story-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2.5rem 0 3rem;
+}
+
+.story-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.story-header h2 {
+  margin: 0;
+  color: var(--deep-blue);
+  font-size: 2.2rem;
+}
+
+.story-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+/* Reading length tabs */
+
+.story-tabs {
+  display: flex;
+  gap: 1.75rem;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 1.75rem;
+}
+
+.story-tab {
+  position: relative;
+  background: transparent;
+  border: none;
+  padding: 0.75rem 0;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.story-tab:hover {
+  color: var(--deep-blue);
+}
+
+.story-tab.active {
+  color: var(--deep-blue);
+  font-weight: 600;
+}
+
+.story-tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--dusty-blue);
+}
+
+.story-tab:focus-visible {
+  outline: 2px solid var(--dusty-blue-deep);
+  outline-offset: 4px;
+}
+
+/* Story text */
+
+.story-content {
+  color: var(--deep-blue);
+  animation: story-fade 0.3s ease;
+}
+
+.story-content[hidden] {
+  display: none;
+}
+
+.story-content p {
+  font-size: 1rem;
+  line-height: 1.85;
+  margin: 0 0 1.15rem;
+}
+
+.story-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Long version chapters */
+
+.story-chapter {
+  margin-bottom: 2.5rem;
+}
+
+.story-chapter:last-child {
+  margin-bottom: 0;
+}
+
+.story-chapter h3 {
+  font-size: 1.45rem;
+  font-weight: 500;
+  color: var(--deep-blue);
+  margin: 0 0 1rem;
+}
+
+/* Links within the story */
+
+.story-content a {
+  color: var(--dusty-blue-deep);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--dusty-blue);
+  text-underline-offset: 4px;
+  transition: color 0.2s ease;
+}
+
+.story-content a:hover {
+  color: var(--rose-deep);
+}
+
+/* Fade between versions */
+
+@keyframes story-fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-content {
+    animation: none;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 720px) {
+  .story-section {
+    padding: 2rem 0 2.5rem;
+  }
+
+  .story-header h2 {
+    font-size: 1.85rem;
+  }
+
+  .story-header {
+    gap: 0.75rem;
+  }
+
+  .story-tabs {
+    gap: 1.25rem;
+  }
+
+  .story-tab {
+    font-size: 0.85rem;
+  }
+
+  .story-content p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+
+  .story-chapter h3 {
+    font-size: 1.3rem;
+  }
+
+  .story-chapter {
+    margin-bottom: 2rem;
+  }
+}
