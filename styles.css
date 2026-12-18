@@ -3214,3 +3214,27 @@ button:focus-visible {
     gap: 1.75rem;
   }
 }
+
+/* Single team photo */
+
+.case-team-photo {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto 4rem;
+}
+
+.case-team-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.case-team-photo figcaption {
+  margin-top: 0.75rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--muted);
+}

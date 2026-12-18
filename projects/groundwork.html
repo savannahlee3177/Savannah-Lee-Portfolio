@@ -8,12 +8,13 @@
   <title>GroundWork AI | Savannah Lee</title>
 
   <meta name="description"
-    content="An AI-powered infrastructure maintenance platform designed to help cities identify potholes and sidewalk cracks before they become bigger problems.">
+    content="An AI-powered infrastructure maintenance platform designed to help cities identify, review, and prioritize potholes and sidewalk cracks.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet">
 
   <link rel="stylesheet" href="../styles.css">
@@ -22,16 +23,6 @@
 
 <body class="case-study-page">
 
-  <!--
-    TO DO before publishing (search this file for "TODO"):
-    1. Team size in the facts row
-    2. Result line in the summary
-    3. Devpost / GitHub links in the summary
-    4. Outcome section numbers
-    5. What I'd do next
-    6. Swap each gray placeholder for a screenshot (alt text is already written for you)
-  -->
-
   <!-- NAVIGATION -->
 
   <header class="nav">
@@ -39,15 +30,19 @@
     <a href="../index.html" class="logo">SL</a>
 
     <nav aria-label="Main navigation">
+
       <a href="../about.html">About</a>
-      <a href="../index.html#work" class="current">Projects</a>
+
+      <a href="../index.html#work" class="current">
+        Projects
+      </a>
+
       <a href="../leadership.html">Experience</a>
-      <a href="../files/resume.pdf"
-        class="nav-resume"
-        target="_blank"
-        rel="noopener noreferrer">
+
+      <a href="../files/resume.pdf" class="nav-resume" target="_blank" rel="noopener noreferrer">
         Resume ↗
       </a>
+
     </nav>
 
   </header>
@@ -62,14 +57,16 @@
 
     <section class="case-hero">
 
-      <p class="case-eyebrow">GroundWork AI · DubHacks 2026</p>
+      <p class="case-eyebrow">
+        GroundWork AI · DubHacks 2026
+      </p>
 
       <h1>Making our streets a little safer with AI.</h1>
 
       <p class="case-subtitle">
-        Turning everyday street imagery into actionable insights
-        to prevent small infrastructure issues from becoming
-        bigger problems.
+        Using computer vision and street-level imagery to help
+        cities identify infrastructure damage before it becomes
+        a larger safety concern or costly repair.
       </p>
 
     </section>
@@ -79,10 +76,10 @@
     <figure class="case-cover">
 
       <img src="../img/groundwork/dashboard-full.png"
-           alt="GroundWork AI dashboard showing the Road Condition Overview, a saved inspection map of the Seattle area and Brooklyn, and reviewer roles in the sidebar" />
+        alt="GroundWork AI dashboard showing road conditions, saved inspection maps, and reviewer roles">
 
       <figcaption>
-        Our AI-powered infrastructure maintenance platform.
+        GroundWork AI's infrastructure inspection dashboard.
       </figcaption>
 
     </figure>
@@ -98,13 +95,12 @@
 
       <div class="case-meta-item">
         <h2>Role</h2>
-        <p>Lead Frontend Programmer</p>
+        <p>Frontend Lead</p>
       </div>
 
       <div class="case-meta-item">
         <h2>Team</h2>
-        <!-- TODO: team size and hackathon length -->
-        <p class="todo">4 people · 36 hours</p>
+        <p>4 people · 36 hours</p>
       </div>
 
       <div class="case-meta-item">
@@ -116,7 +112,7 @@
         <h2>Tools</h2>
         <p>
           React, Vite, React Leaflet, FastAPI,
-          YOLO, SQLite, Mapillary API
+          YOLO11, SQLite, Mapillary API
         </p>
       </div>
 
@@ -133,23 +129,24 @@
         <h2>Small cracks, bigger consequences.</h2>
 
         <p>
-          Potholes and sidewalk cracks are easy to overlook
-          until they become serious safety hazards or costly
-          repairs.
+          Identifying and monitoring infrastructure damage
+          across an entire city can be difficult. We wanted
+          to explore how existing street imagery could
+          support a more preventative approach to maintenance.
         </p>
 
       </section>
 
       <section class="case-overview-item">
 
-        <p class="case-label">What I did</p>
+        <p class="case-label">My Role</p>
 
-        <h2>Led the frontend.</h2>
+        <h2>Making detection data usable.</h2>
 
         <p>
-          Built the interactive map dashboard in React and
-          React Leaflet, and connected our detection data
-          to it through backend APIs.
+          I led frontend development, built the interactive
+          map and issue management interface, and contributed
+          to backend development through API integration.
         </p>
 
       </section>
@@ -158,48 +155,63 @@
 
         <p class="case-label">Result</p>
 
-        <h2>Turning detections into decisions.</h2>
+        <h2>From an idea to a working prototype.</h2>
 
-        <!-- TODO: one sentence on what you had working by the end -->
-        <p class="todo">
-          What did you finish by demo time? For example,
-          how many images you ran through the model or
-          what the judges said.
+        <p>
+          Within 36 hours, our team built a prototype that
+          connected computer vision with an interactive
+          dashboard for locating, reviewing, and prioritizing
+          infrastructure damage.
         </p>
 
       </section>
 
     </div>
 
-    <!-- TODO: add your real links below, then remove the comment markers wrapping the links block -->
-    <!--
     <div class="case-links case-links-center">
-      <a href="DEVPOST LINK" target="_blank" rel="noopener noreferrer">View on Devpost ↗</a>
-      <a href="GITHUB LINK" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-    </div>
-    -->
 
-    <!-- CONTEXT -->
+      <a href="https://devpost.com/software/groundwork-ai" target="_blank" rel="noopener noreferrer">
+        View on Devpost ↗
+      </a>
+
+    </div>
+
+    <!-- CONTEXT AND PROBLEM -->
 
     <section class="case-section">
 
-      <p class="case-label">Context</p>
+      <p class="case-label">Context & Problem</p>
 
       <h2>What can we do with the things we pass by every day?</h2>
 
       <p>
-        During DubHacks, my team and I wanted to explore how
-        artificial intelligence could help cities identify
-        these infrastructure issues earlier, allowing them
-        to take preventative action before they develop into
-        more serious safety hazards or costly repairs.
+        We've all walked past a cracked sidewalk or driven
+        over a pothole without thinking too much about it.
+        During DubHacks, my team and I started thinking
+        about how cities could identify these issues
+        earlier and whether AI could help.
       </p>
 
       <p>
-        We were particularly interested in how we could take
-        something as readily available as street-level imagery
-        and turn it into information that could actually help
-        communities.
+        What interested us was the amount of street-level
+        imagery that already exists. Instead of relying
+        entirely on new inspections or reports, we wanted
+        to explore how existing images could be used to
+        identify potential maintenance needs.
+      </p>
+
+      <p>
+        But detecting damage was only one part of the
+        problem. Someone still needed to know where the
+        damage was, whether the detection was accurate,
+        and how urgently it needed to be addressed.
+      </p>
+
+      <p>
+        This shifted our focus from simply building an
+        object detection model to designing a tool that
+        could support the people responsible for maintaining
+        our streets.
       </p>
 
     </section>
@@ -210,51 +222,25 @@
 
       <figure>
 
-        <img src="../img/groundwork/sidewalk-crack.jpeg" alt="A cracked section of sidewalk" />
+        <img src="../img/groundwork/sidewalk-crack.jpeg" alt="A cracked section of sidewalk" loading="lazy">
 
         <figcaption>
-          Sidewalk damage that could develop into a
-          larger safety concern.
+          An example of sidewalk surface damage.
         </figcaption>
 
       </figure>
 
       <figure>
 
-        <img src="../img/groundwork/pothole.webp" alt="A pothole in a city street" />
+        <img src="../img/groundwork/pothole.webp" alt="A pothole in a city street" loading="lazy">
 
         <figcaption>
-          Road damage that could benefit from
-          earlier identification.
+          An example of road surface damage.
         </figcaption>
 
       </figure>
 
     </div>
-
-    <!-- PROBLEM -->
-
-    <section class="case-section">
-
-      <p class="case-label">The Problem</p>
-
-      <h2>Identifying road damage is only half the battle.</h2>
-
-      <p>
-        Detecting a pothole or sidewalk crack is useful,
-        but that information doesn't mean much if someone
-        can't easily locate it, understand its severity,
-        or determine what needs to happen next.
-      </p>
-
-      <p>
-        We wanted to bridge the gap between AI-generated
-        detections and the people responsible for maintaining
-        our streets, making preventative maintenance a more
-        approachable process.
-      </p>
-
-    </section>
 
     <!-- OPPORTUNITY -->
 
@@ -263,9 +249,8 @@
       <p class="case-label">Opportunity</p>
 
       <h2>
-        How might we help cities identify and address
-        infrastructure damage before it becomes a
-        more serious problem?
+        How might we turn existing street imagery into
+        useful information for city maintenance teams?
       </h2>
 
     </section>
@@ -279,32 +264,44 @@
       <h2>Introducing GroundWork AI.</h2>
 
       <p>
-        We built a platform that uses computer vision to
-        identify potholes and sidewalk cracks from street-level
-        imagery and presents the findings through an
-        interactive dashboard.
+        GroundWork AI is an infrastructure maintenance
+        prototype that identifies potential potholes and
+        sidewalk cracks from street-level imagery and
+        displays the results through an interactive dashboard.
       </p>
 
       <p>
-        Our goal was to give municipalities a centralized
-        way to visualize, review, and prioritize infrastructure
-        issues before they become more serious problems.
+        We designed the platform with municipal maintenance
+        staff and infrastructure reviewers in mind. Rather
+        than presenting AI detections as final decisions,
+        we wanted to give users the information they
+        needed to evaluate and act on them.
+      </p>
+
+      <h3>Inspect</h3>
+
+      <p>
+        Explore infrastructure conditions across different
+        geographic areas and access saved inspection maps.
+      </p>
+
+      <h3>Review</h3>
+
+      <p>
+        Examine individual detections, their locations,
+        damage types, and review statuses before deciding
+        whether further attention is needed.
+      </p>
+
+      <h3>Prioritize</h3>
+
+      <p>
+        Use priority levels and filtering tools to narrow
+        down maintenance concerns and identify which
+        issues may need attention first.
       </p>
 
     </section>
-
-    <!-- PRODUCT SCREENSHOT -->
-
-    <figure class="case-image">
-
-      <img src="../img/groundwork/dashboard-full.png" alt="Full GroundWork AI dashboard showing detected issues and their repair priorities" />
-
-      <figcaption>
-        A centralized view of detected infrastructure issues
-        and their maintenance priorities.
-      </figcaption>
-
-    </figure>
 
     <!-- HOW IT WORKS -->
 
@@ -312,37 +309,46 @@
 
       <p class="case-label">How It Works</p>
 
-      <h2>From street imagery to actionable information.</h2>
+      <h2>From street imagery to an interactive map.</h2>
 
       <p>
-        Our platform brings together street-level imagery,
-        computer vision, backend APIs, and an interactive
-        frontend to transform raw images into useful
-        maintenance information.
+        We used the Mapillary API to access street-level
+        imagery and geographic information. Our YOLO11
+        model identified potential infrastructure damage,
+        while FastAPI and SQLite supported the organization
+        and delivery of detection data.
+      </p>
+
+      <p>
+        The results were then displayed through a React
+        dashboard, where users could explore individual
+        detections alongside their geographic locations.
       </p>
 
     </section>
+
+    <!-- DETECTION IMAGES -->
 
     <div class="case-photo-grid">
 
       <figure>
 
-        <img src="../img/groundwork/detection.png" alt="Street image with boxes drawn around potholes and cracks found by the YOLO model" />
+        <img src="../img/groundwork/detection.png"
+          alt="Street-level imagery with bounding boxes around infrastructure damage detected by YOLO11" loading="lazy">
 
         <figcaption>
-          Using computer vision to identify potholes
-          and sidewalk cracks.
+          Computer vision detections from street-level imagery.
         </figcaption>
 
       </figure>
 
       <figure>
 
-        <img src="../img/groundwork/geolocated.png" alt="Detected issues plotted at their locations on a map" />
+        <img src="../img/groundwork/geolocated.png"
+          alt="Infrastructure detections displayed at geographic locations on a map" loading="lazy">
 
         <figcaption>
-          Connecting detected issues with their
-          geographic locations.
+          Connecting detections with geographic information.
         </figcaption>
 
       </figure>
@@ -355,19 +361,19 @@
 
       <p class="case-label">My Contribution</p>
 
-      <h2>Bringing the frontend and backend together.</h2>
+      <h2>Building the experience behind the detections.</h2>
 
       <p>
-        While my primary responsibility was leading frontend
-        development, I also contributed to the backend by
-        working with APIs and connecting different components
-        of our system.
+        As the frontend lead, I was responsible for
+        translating our detection data into an interface
+        that someone could actually navigate and use.
       </p>
 
       <p>
-        Getting to work across both areas gave me the opportunity
-        to think about the product beyond just what users
-        would see on their screens.
+        I also contributed to backend development,
+        particularly through API integration. Working
+        on both sides made me think about the product
+        beyond just what showed up on screen.
       </p>
 
     </section>
@@ -380,36 +386,38 @@
 
         <p class="case-label">01 / Frontend</p>
 
-        <h3>Making complex data easier to navigate.</h3>
+        <h3>Designing around the user's next decision.</h3>
 
         <p>
-          I built an interactive dashboard using React
-          and React Leaflet, focusing on how users could
-          navigate and interpret the information generated
-          by our AI model.
+          I built the interactive dashboard using React
+          and React Leaflet, focusing on how users would
+          move between a city-wide overview and the details
+          of an individual infrastructure issue.
         </p>
 
         <p>
-          Each detected issue needed to communicate its
-          location, type, severity, and review status
-          without overwhelming the user.
+          Each issue needed to communicate its location,
+          damage type, priority, and review status. I
+          organized this information through map markers,
+          issue cards, and filtering functionality.
         </p>
 
         <p>
-          I organized this information through an interactive
-          map, color-coded priorities, issue cards, and
-          filtering functionality.
+          My goal was to make it easy for someone to
+          identify an issue on the map, understand what
+          they were looking at, and determine what
+          information they needed next.
         </p>
 
       </div>
 
       <figure>
 
-        <img src="../img/groundwork/issue-cards.png" alt="Dashboard issue cards showing each detection’s location, type, severity and review status" />
+        <img src="../img/groundwork/issue-cards.png"
+          alt="GroundWork AI issue cards displaying location, damage type, priority, and review status" loading="lazy">
 
         <figcaption>
-          Organizing infrastructure information into
-          an approachable interface.
+          Individual issue cards within the dashboard.
         </figcaption>
 
       </figure>
@@ -424,30 +432,39 @@
 
         <p class="case-label">02 / Backend</p>
 
-        <h3>Connecting the moving pieces.</h3>
+        <h3>Making the data work beyond the model.</h3>
 
         <p>
-          I also worked with backend APIs to help connect
-          the information generated by our detection system
-          with the frontend dashboard.
+          Alongside frontend development, I worked with
+          APIs to help connect street-level imagery,
+          geographic information, and detection results
+          with the dashboard.
         </p>
 
         <p>
-          This involved understanding how our data was
-          structured, how the APIs communicated with the
-          interface, and how different parts of our system
-          needed to work together.
+          One of the important considerations was how
+          information would be passed between the backend
+          and frontend. A map marker needed coordinates,
+          while an issue card needed information such as
+          its damage type, priority, and review status.
+        </p>
+
+        <p>
+          Understanding these dependencies helped me
+          connect the technical requirements of our system
+          with the needs of the interface.
         </p>
 
       </div>
 
       <figure>
 
-        <img src="../img/groundwork/api-workflow.png" alt="Diagram of detection data flowing from the model through FastAPI to the dashboard" />
+        <img src="../img/groundwork/api-workflow.png"
+          alt="System architecture diagram showing Mapillary API, YOLO11, FastAPI, SQLite, and the React dashboard"
+          loading="lazy">
 
         <figcaption>
-          Connecting detection data with the
-          user-facing dashboard.
+          A simplified overview of our system architecture.
         </figcaption>
 
       </figure>
@@ -458,20 +475,38 @@
 
     <section class="case-section">
 
-      <p class="case-label">Design Decisions</p>
+      <p class="case-label">Product & Design Decisions</p>
+
+      <h2>What information matters most?</h2>
+
+      <p>
+        One of the things I thought about while building
+        the dashboard was how much information a user
+        would need at different points in their workflow.
+      </p>
+
+      <p>
+        Someone looking at an entire inspection area
+        doesn't necessarily need every detail about every
+        detection. They need a way to quickly understand
+        the overall conditions and narrow down their focus.
+      </p>
+
+    </section>
+
+    <!-- PRIORITY LEVELS -->
+
+    <section class="case-section">
+
+      <p class="case-label">01 / Prioritization</p>
 
       <h2>Not every pothole needs the same amount of attention.</h2>
 
       <p>
-        One of my biggest considerations when building
-        the dashboard was how to communicate the severity
-        of different infrastructure issues.
-      </p>
-
-      <p>
-        Rather than displaying every detection in the same
-        way, I used color-coded markers to distinguish
-        between different priority levels.
+        We organized infrastructure issues into four
+        priority levels: Critical, High, Medium, and Low.
+        I represented these levels through color-coded
+        map markers and labels within the issue cards.
       </p>
 
       <div class="case-priorities">
@@ -499,66 +534,110 @@
       </div>
 
       <p>
-        This made it easier to distinguish between issues
-        that might require immediate attention and those
-        that could be addressed later.
+        Instead of asking users to inspect every detection
+        individually, this structure gives them a starting
+        point for deciding where to focus their attention.
+      </p>
+
+      <p>
+        For a real-world implementation, these priority
+        levels would need to be validated with maintenance
+        professionals. Factors such as the size of the
+        damage, pedestrian accessibility, and location
+        could all influence how urgently an issue should
+        be addressed.
       </p>
 
     </section>
 
-    <!-- MAP IMAGE -->
+    <!-- PRIORITY MAP -->
 
     <figure class="case-image">
 
-      <img src="../img/groundwork/priority-map.png" alt="Interactive map with color-coded markers for Critical, High, Medium and Low priority issues" />
+      <img src="../img/groundwork/priority-map.png"
+        alt="Interactive infrastructure map with color-coded maintenance priority markers" loading="lazy">
 
       <figcaption>
-        Color-coded markers help communicate
-        infrastructure maintenance priorities.
+        Using visual indicators to communicate different
+        maintenance priorities.
       </figcaption>
 
     </figure>
 
-    <!-- INFORMATION DESIGN -->
+    <!-- HUMAN REVIEW -->
 
     <div class="case-split">
 
       <div class="case-split-content">
 
-        <p class="case-label">Information Design</p>
+        <p class="case-label">02 / Human Review</p>
 
-        <h3>Giving users the bigger picture and the little details.</h3>
+        <h3>AI finds the issue. People make the decision.</h3>
 
         <p>
-          I wanted the map and issue information to work
-          together rather than feel like two separate
-          parts of the dashboard.
+          A detection from an AI model doesn't necessarily
+          mean that a repair is needed. Models can make
+          mistakes, and infrastructure decisions often
+          require more context than a single image can provide.
         </p>
 
         <p>
-          The map provides a broader geographic view,
-          while individual issue cards communicate the
-          details behind each detection.
+          This is why our dashboard included reviewer
+          roles and review statuses. We wanted to
+          distinguish between an issue identified by
+          the model and one that had been evaluated
+          by a person.
         </p>
 
         <p>
-          This allows users to explore the information
-          without losing sight of the bigger picture.
+          The intention was to use AI as a tool to support
+          maintenance staff rather than replace their judgment.
         </p>
 
       </div>
 
       <figure>
 
-        <img src="../img/groundwork/issue-details.png" alt="Issue detail view with filters for priority and status" />
+        <img src="../img/groundwork/issue-details.png"
+          alt="GroundWork AI issue details showing detection information and review status" loading="lazy">
 
         <figcaption>
-          Exploring individual infrastructure issues.
+          Detection information and review status within
+          the dashboard.
         </figcaption>
 
       </figure>
 
     </div>
+
+    <!-- SAVED INSPECTIONS -->
+
+    <section class="case-section">
+
+      <p class="case-label">03 / Saved Inspections</p>
+
+      <h2>Thinking beyond a single inspection.</h2>
+
+      <p>
+        Infrastructure maintenance isn't a one-time task.
+        Different areas need to be inspected, reviewed,
+        and revisited over time.
+      </p>
+
+      <p>
+        Our dashboard included saved inspection maps
+        to give users a way to organize their work
+        around different geographic areas.
+      </p>
+
+      <p>
+        Rather than treating every detection as an
+        isolated piece of information, we wanted the
+        platform to support a more organized inspection
+        process that users could return to.
+      </p>
+
+    </section>
 
     <!-- COLLABORATION -->
 
@@ -566,44 +645,49 @@
 
       <p class="case-label">Collaboration</p>
 
-      <h2>Bringing all the moving pieces together.</h2>
+      <h2>Four people, 36 hours, and one shared goal.</h2>
 
       <p>
-        Working on a project involving machine learning,
-        backend development, and frontend design meant
-        that communication was especially important.
+        Our project involved machine learning, backend
+        development, and frontend development, all of
+        which depended on one another.
       </p>
 
       <p>
-        I needed to understand what information our detection
-        system could provide and how that information could
-        be translated into a meaningful user experience.
+        For example, the information I needed to display
+        on the frontend depended on what our model could
+        identify and what our backend could provide.
+        Features like map markers and issue cards couldn't
+        be developed in isolation from the rest of the system.
       </p>
 
       <p>
-        Having the opportunity to contribute to both the
-        frontend and backend gave me a better understanding
-        of the product as a whole. It was exciting to work
-        outside of my primary area of development and see
-        how everything came together.
+        With only 36 hours, we also had to be realistic
+        about what we could accomplish. Our main priority
+        was creating an end-to-end experience that
+        demonstrated our idea, rather than trying to
+        build a complete maintenance management system.
+      </p>
+
+      <p>
+        I really enjoyed getting to work across different
+        areas of the project and seeing how everyone's
+        contributions fit together by the end.
       </p>
 
     </section>
 
-    <!-- TEAM PHOTOS -->
+    <!-- TEAM PHOTO -->
 
-    <div class="case-photo-grid">
+    <figure class="case-team-photo">
 
-      <figure>
+      <img src="../img/groundwork/team.jpeg" alt="The GroundWork AI team at DubHacks 2026" loading="lazy">
 
-        <img src="../img/groundwork/team.jpeg" alt="The GroundWork AI team at DubHacks 2026" />
+      <figcaption>
+        The people behind GroundWork AI!
+      </figcaption>
 
-
-        <figcaption>
-          The people behind GroundWork AI!
-        </figcaption>
-
-    </div>
+    </figure>
 
     <!-- OUTCOME -->
 
@@ -613,30 +697,46 @@
 
       <h2>What we had by demo time.</h2>
 
-      <!-- TODO: one or two sentences in your own words -->
-      <p class="todo">
-        Describe what was working at the end of the hackathon
-        and any feedback you got from judges or other teams.
+      <p>
+        By the end of DubHacks, we had built a prototype
+        that connected street-level imagery, computer
+        vision, backend APIs, and an interactive
+        infrastructure dashboard.
+      </p>
+
+      <p>
+        The dashboard brought together geographic
+        detections, issue details, filtering, maintenance
+        priorities, and review information in one place.
+      </p>
+
+      <p>
+        Although the prototype would need further
+        testing before being used by actual municipalities,
+        it demonstrated how AI-generated detections
+        could be presented within a broader infrastructure
+        maintenance workflow.
       </p>
 
     </section>
 
-    <!-- TODO: replace with real numbers, or delete this block -->
+    <!-- PROJECT NUMBERS -->
+
     <div class="case-impact-grid">
 
       <div class="case-impact-item">
-        <strong class="todo">00</strong>
-        <p>street images analyzed</p>
+        <strong>36</strong>
+        <p>hours to build</p>
+      </div>
+
+      <div class="case-impact-item">
+        <strong>2</strong>
+        <p>types of infrastructure damage</p>
       </div>
 
       <div class="case-impact-item">
         <strong>4</strong>
-        <p>priority levels for repairs</p>
-      </div>
-
-      <div class="case-impact-item">
-        <strong class="todo">00</strong>
-        <p>hours to build</p>
+        <p>maintenance priority levels</p>
       </div>
 
     </div>
@@ -645,16 +745,57 @@
 
     <section class="case-section">
 
-      <p class="case-label">What I'd do next</p>
+      <p class="case-label">What's Next</p>
 
       <h2>If we kept building.</h2>
 
-      <!-- TODO: two or three ideas in your own words -->
-      <ul class="case-list">
-        <li class="todo">Something you'd test with real city staff</li>
-        <li class="todo">A feature you'd add</li>
-        <li class="todo">Something you'd improve about the model or data</li>
-      </ul>
+      <p>
+        We built GroundWork AI around our understanding
+        of the problem, but there is still a lot I would
+        want to learn before developing it into something
+        intended for real-world use.
+      </p>
+
+      <h3>01. Understand existing maintenance workflows.</h3>
+
+      <p>
+        I'd start by speaking with city maintenance staff
+        to understand how they currently identify, review,
+        and prioritize infrastructure issues. I'd want
+        to find out whether our dashboard fits into their
+        existing workflow and which features would
+        actually save them time.
+      </p>
+
+      <h3>02. Validate how we prioritize damage.</h3>
+
+      <p>
+        I'd work with maintenance professionals to
+        establish clearer criteria for our four priority
+        levels. A small crack in a heavily used pedestrian
+        area, for example, might require different
+        consideration than similar damage somewhere else.
+      </p>
+
+      <h3>03. Improve detection reliability.</h3>
+
+      <p>
+        I'd want to evaluate the model across different
+        road surfaces, lighting conditions, and geographic
+        areas. Understanding false positives and missed
+        detections would help us determine when users
+        could rely on the model and when additional
+        review would be necessary.
+      </p>
+
+      <h3>04. Expand the maintenance workflow.</h3>
+
+      <p>
+        I'd explore developing the work order process
+        further, including assigning repairs, tracking
+        progress, and maintaining a history of reviewed
+        and resolved infrastructure issues.
+      </p>
 
     </section>
 
@@ -664,46 +805,47 @@
 
       <p class="case-label">Lessons Learned</p>
 
-      <h2>A powerful technology still needs a thoughtful interface.</h2>
+      <h2>What I'm taking away from GroundWork AI.</h2>
+
+      <h3>01. Understand the system, not just your own part.</h3>
 
       <p>
-        GroundWork AI taught me that building an intelligent
-        system is only part of creating a useful product.
-        The way people interact with its information is
-        just as important.
-      </p>
-
-      <h3>Think beyond your own role.</h3>
-
-      <p>
-        Working across the frontend and backend helped me
-        understand how individual technical decisions can
-        influence the overall product experience. It also
-        reminded me how valuable it is to understand what
-        the rest of your team is working on.
-      </p>
-
-      <h3>Keep the original problem in mind.</h3>
-
-      <p>
-        With so many interesting technical possibilities,
-        it's easy to get caught up in what you can build.
-        This project reminded me to keep coming back to
-        why we were building it in the first place.
-      </p>
-
-      <h3>Technology is only part of the solution.</h3>
-
-      <p>
-        What I enjoyed most was getting to think beyond
-        the code and consider how someone might actually
-        use what we were building.
+        Working on both the frontend and backend showed
+        me how closely technical decisions are connected
+        to the user experience. Something as simple as
+        displaying an issue on a map depends on having
+        the right geographic information available
+        from the backend.
       </p>
 
       <p>
-        This experience reinforced how much I enjoy working
-        at the intersection of technology, design, and
-        problem-solving.
+        It made me appreciate how important it is to
+        understand what other people on the team are
+        working on, especially when building a product
+        under a tight deadline.
+      </p>
+
+      <h3>02. Start with the decision the user needs to make.</h3>
+
+      <p>
+        While designing the dashboard, I found myself
+        thinking less about how much information we
+        could display and more about what someone
+        would actually need to know.
+      </p>
+
+      <p>
+        Features like priority markers, review statuses,
+        and issue cards made me realize that the value
+        of our product wasn't just in detecting damage.
+        It was in helping someone understand what to
+        do with that information.
+      </p>
+
+      <p>
+        That was one of my favorite parts of this project,
+        and another reason I've become so interested
+        in product management.
       </p>
 
     </section>
@@ -713,14 +855,17 @@
     <nav class="case-navigation" aria-label="Project navigation">
 
       <a href="../index.html#work" class="case-nav-link">
+
         <span>← Back to</span>
         <strong>All Projects</strong>
+
       </a>
 
-      <a href="room-planner.html"
-        class="case-nav-link case-next">
+      <a href="room-planner.html" class="case-nav-link case-next">
+
         <span>Next project →</span>
         <strong>3D Room Planner</strong>
+
       </a>
 
     </nav>
@@ -740,15 +885,11 @@
 
     <div class="footer-links">
 
-      <a href="mailto:savannahlee3177@gmail.com"
-        class="btn primary">
+      <a href="mailto:savannahlee3177@gmail.com" class="btn primary">
         Email me
       </a>
 
-      <a href="https://www.linkedin.com/in/slee3177/"
-        class="btn ghost"
-        target="_blank"
-        rel="noopener noreferrer">
+      <a href="https://www.linkedin.com/in/slee3177/" class="btn ghost" target="_blank" rel="noopener noreferrer">
         LinkedIn ↗
       </a>
 
