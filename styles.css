@@ -3162,3 +3162,55 @@ button:focus-visible {
   }
 
 }
+
+/* ========================================
+   CASE STUDY TEMPLATE ADDITIONS
+   (summary row, five-item facts, lists)
+======================================== */
+
+.case-meta.five {
+  grid-template-columns: 1fr 1.2fr 0.9fr 1fr 1.8fr;
+}
+
+.case-overview-grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.case-overview-grid.three h2 {
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+}
+
+.case-links-center {
+  justify-content: center;
+  max-width: 900px;
+  margin: 0 auto 4.5rem;
+}
+
+.case-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.case-list li {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin-bottom: 0.4rem;
+}
+
+.case-cover img {
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+
+@media (max-width: 900px) {
+  .case-meta.five {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .case-overview-grid.three {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}
