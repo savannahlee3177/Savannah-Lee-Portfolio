@@ -1,385 +1,659 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3D Room Planner | Savannah Lee</title>
-  <meta name="description" content="An interactive 3D room planning tool that makes interior design more accessible and personalized." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
-  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>GroundWork AI | Savannah Lee</title>
+
+  <meta name="description"
+    content="A DubHacks project that finds potholes and sidewalk cracks in street photos and maps them so cities can decide what to fix first.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" href="../img/favicon.png">
 </head>
 
-<body>
+<body class="case-study-page">
+
+  <!-- NAVIGATION -->
+
   <header class="nav">
-    <a href="#top" class="logo">SL</a>
-    <nav>
-      <a href="about.html">About</a>
-      <a href="#work">Projects</a>
-      <a href="leadership.html">Leadership</a>
-      <a href="files/resume.pdf"
-         class="nav-resume" target="_blank"
-         rel="noopener noreferrer">Resume ↗</a>
+
+    <a href="../index.html" class="logo">SL</a>
+
+    <nav aria-label="Main navigation">
+
+      <a href="../about.html">About</a>
+
+      <a href="../index.html#work" class="current">
+        Projects
+      </a>
+
+      <a href="../leadership.html">Experience</a>
+
+      <a href="../files/resume.pdf" class="nav-resume" target="_blank" rel="noopener noreferrer">
+        Resume ↗
+      </a>
+
     </nav>
+
   </header>
 
-  <main>
-    <article class="detail">
-      <a href="../index.html#work" class="back-link">← Back to Work</a>
+  <main class="case-study">
 
-      <!-- Project Introduction -->
-      <header class="detail-header">
-        <p class="eyebrow">November 2026 · Product Design &amp; Development</p>
-        <h1>3D Room Planner</h1>
-        <p class="detail-lede">
-          An interactive design tool that transforms 2D floor plans
-          into customizable 3D spaces, making it easier to visualize,
-          furnish, and personalize a room before making purchases.
-        </p>
-      </header>
+    <a href="../index.html#work" class="case-back">
+      ← Back to projects
+    </a>
 
-      <!-- Project Overview -->
-      <dl class="facts">
-        <div>
-          <dt>My role</dt>
-          <dd>Product Designer &amp; Developer</dd>
-        </div>
-        <div>
-          <dt>Team</dt>
-          <dd>
-            <p>Samantha Oh · Backend</p>
-            <p>Jayden Salman · Full-Stack</p>
-            <p>Nitya Shankar · UI/UX</p>
-          </dd>
-        </div>
-        <div>
-          <dt>Timeline</dt>
-          <dd>Fall 2026</dd>
-        </div>
-        <div>
-          <dt>Skills</dt>
-          <dd>
-            Frontend Development · UI/UX Design ·
-            Information Architecture · Interactive Development ·
-            Spatial Visualization
-          </dd>
-        </div>
-      </dl>
+    <!-- PROJECT HERO -->
 
-      <!-- Project Cover -->
-      <figure class="detail-hero">
-        <img
-          class="thumb-2-img"
-          src="../img/room-planner.png"
-          alt="Interactive 3D Room Planner interface"
-        />
-      </figure>
+    <section class="case-hero">
 
-      <div class="cta-row">
-        <a
-          href="https://plan-your-3d-room.vercel.app/"
-          class="btn primary"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Try It Out ↗
-        </a>
+      <p class="case-eyebrow">
+        GroundWork AI · DubHacks 2026
+      </p>
+
+      <h1>Making our streets a little safer with AI</h1>
+
+      <p class="case-subtitle">
+        GroundWork AI scans street photos for potholes and
+        sidewalk cracks and puts them on a map, so cities can
+        catch damage early and fix the worst spots first.
+      </p>
+
+    </section>
+
+    <!-- MAIN PROJECT IMAGE -->
+
+    <figure class="case-cover">
+
+      <img src="../img/groundwork/dashboard-full.png"
+        alt="GroundWork AI inspection map of Seattle with issues marked by priority color">
+
+      <figcaption>
+        The inspection map, with each issue colored by priority.
+      </figcaption>
+
+    </figure>
+
+    <!-- PROJECT DETAILS -->
+
+    <section class="case-meta" aria-label="Project details">
+
+      <div class="case-meta-item">
+        <h2>Timeline</h2>
+        <p>October 2026</p>
       </div>
 
-      <!-- The Problem -->
-      <section class="detail-section">
-        <h2>The Problem</h2>
+      <div class="case-meta-item">
+        <h2>Role</h2>
+        <p>Frontend Lead</p>
+      </div>
+
+      <div class="case-meta-item">
+        <h2>Team</h2>
+        <p>4 people</p>
+      </div>
+
+      <div class="case-meta-item">
+        <h2>Tools</h2>
         <p>
-          Furnishing a new space can be exciting, but figuring out
-          what actually fits is often frustrating. Between measuring
-          rooms, comparing furniture dimensions, and imagining how
-          everything will look together, it can be difficult to make
-          confident design decisions before purchasing anything.
+          React, Vite, React Leaflet, FastAPI,
+          YOLO11, SQLite, Mapillary API
         </p>
+      </div>
+
+    </section>
+
+    <!-- QUICK SUMMARY -->
+
+    <div class="case-overview-grid three">
+
+      <section class="case-overview-item">
+
+        <p class="case-label">Problem</p>
+
+        <h2>Small cracks, bigger consequences</h2>
+
         <p>
-          This is especially challenging for students, renters,
-          and people moving into new spaces who may have limited
-          budgets or access to professional interior design tools.
-          Many traditional floor plans also make it difficult to
-          visualize how a room will feel in real life.
+          Cities can't inspect every street all the time, so
+          damage usually gets reported once it's already a
+          problem. We wanted to see if photos that already
+          exist could flag it sooner.
         </p>
-        <p>
-          The goal was to create an approachable room planning
-          experience that allows users to experiment with their
-          spaces, explore different layouts, and make more informed
-          decisions about furniture and decor.
-        </p>
+
       </section>
 
-      <!-- My Contributions -->
-      <section class="detail-section">
-        <h2>My Contributions</h2>
-        <ul class="detail-list">
-          <li>
-            Designed and developed the overall website structure,
-            organizing the application's layout, navigation, and
-            user flow.
-          </li>
-          <li>
-            Implemented interactive room selection, allowing users
-            to select and work with individual rooms within a
-            floor plan.
-          </li>
-          <li>
-            Developed interactive wall functionality to support
-            room customization and spatial visualization.
-          </li>
-          <li>
-            Refined room dimension estimates to improve the
-            accuracy and proportions of the 3D visualization.
-          </li>
-          <li>
-            Collaborated with a four-person team to integrate
-            individual features into a cohesive and functional
-            web application.
-          </li>
-        </ul>
-      </section>
+      <section class="case-overview-item">
 
-      <!-- Process -->
-      <section class="detail-section">
-        <h2>Process</h2>
+        <p class="case-label">My Role</p>
+
+        <h2>Making detection data usable</h2>
+
         <p>
-          The project started with a simple question: how can we
-          make designing a room less overwhelming and more fun?
+          I led the frontend, built the map and issue views,
+          and helped hook up the backend APIs.
         </p>
 
-        <ol class="process-list">
-          <li class="process-step">
-            <span class="process-num">01</span>
-            <div>
-              <h3>Identifying the Problem</h3>
-              <p>
-                Explored the challenges of planning a room using
-                traditional floor plans, furniture measurements,
-                and online shopping. The focus was on making
-                spatial planning easier for everyday users.
-              </p>
-            </div>
-          </li>
-
-          <li class="process-step">
-            <span class="process-num">02</span>
-            <div>
-              <h3>Defining the User Experience</h3>
-              <p>
-                Planned a user journey that takes users from
-                providing their room information to visualizing
-                and customizing their space. The goal was to
-                minimize unnecessary steps and make the experience
-                approachable for first-time users.
-              </p>
-            </div>
-          </li>
-
-          <li class="process-step">
-            <span class="process-num">03</span>
-            <div>
-              <h3>Designing the Product</h3>
-              <p>
-                Prioritized interactive 3D visualization, room
-                customization, and furniture placement as core
-                features. The design focused on giving users
-                creative freedom without overwhelming them
-                with complicated controls.
-              </p>
-            </div>
-          </li>
-
-          <li class="process-step">
-            <span class="process-num">04</span>
-            <div>
-              <h3>Bringing the Idea to Life</h3>
-              <p>
-                Turned the product concept into an interactive
-                web application, bringing room planning and
-                interior design together in one experience.
-              </p>
-            </div>
-          </li>
-        </ol>
       </section>
 
-      <!-- Key Decisions -->
-      <section class="detail-section">
-        <h2>Key Decisions</h2>
+      <section class="case-overview-item">
 
-        <div class="decision">
-          <h3>Making Interior Design More Accessible</h3>
-          <p>
-            Rather than designing for professional interior
-            designers, the focus was on everyday users who
-            want to plan their spaces without needing experience
-            with complicated 3D modeling software.
-          </p>
-        </div>
+        <p class="case-label">Result</p>
 
-        <div class="decision">
-          <h3>Balancing Creativity with Practicality</h3>
-          <p>
-            A room should look good, but it also needs to work
-            in real life. Room dimensions and furniture sizing
-            were important considerations alongside aesthetics
-            and personalization.
-          </p>
-        </div>
+        <h2>From street photo to work order</h2>
 
-        <div class="decision">
-          <h3>Giving Users Creative Control</h3>
-          <p>
-            Instead of limiting users to predetermined layouts,
-            the product was designed around experimentation,
-            allowing users to explore different arrangements
-            and discover what works best for their space.
-          </p>
-        </div>
-      </section>
-
-      <!-- Key Features -->
-      <section class="detail-section">
-        <h2>Key Features</h2>
         <p>
-          The product brings together visualization, customization,
-          and practical room planning to make designing a space
-          a more interactive experience.
+          Street photos go through the model and show up as
+          issues on a map that you can filter, prioritize,
+          verify, and turn into work orders.
         </p>
 
-        <div class="deliverables">
-          <div class="deliverable-card">
-            <span class="deliverable-num">01</span>
-            <h3>Interactive 3D Visualization</h3>
-            <p>
-              Visualize a room in three dimensions to better
-              understand its layout, proportions, and available
-              space.
-            </p>
-          </div>
-
-          <div class="deliverable-card">
-            <span class="deliverable-num">02</span>
-            <h3>Customizable Room Layouts</h3>
-            <p>
-              Personalize room dimensions and layouts to reflect
-              the space users are actually working with.
-            </p>
-          </div>
-
-          <div class="deliverable-card">
-            <span class="deliverable-num">03</span>
-            <h3>Furniture &amp; Decor Placement</h3>
-            <p>
-              Experiment with different furniture arrangements
-              and decorative elements before committing to
-              purchases.
-            </p>
-          </div>
-
-          <div class="deliverable-card">
-            <span class="deliverable-num">04</span>
-            <h3>Personalized Design Guidance</h3>
-            <p>
-              Explore design ideas that consider individual
-              preferences, room constraints, and practical
-              furnishing needs.
-            </p>
-          </div>
-        </div>
       </section>
 
-      <!-- Product Showcase -->
-      <!--
-      Uncomment this section when you have screenshots
-      of your actual application.
+    </div>
 
-      <section class="detail-section">
-        <h2>A Look at the Product</h2>
+    <div class="case-links case-links-center">
 
-        <div class="gallery">
-          <figure>
-            <img
-              src="../img/room-upload.jpg"
-              alt="Room setup interface"
-            />
-            <figcaption>Creating a new room</figcaption>
-          </figure>
-
-          <figure>
-            <img
-              src="../img/room-visualization.jpg"
-              alt="Interactive 3D room visualization"
-            />
-            <figcaption>Exploring the 3D space</figcaption>
-          </figure>
-
-          <figure>
-            <img
-              src="../img/room-furniture.jpg"
-              alt="Furniture customization interface"
-            />
-            <figcaption>Customizing furniture and layout</figcaption>
-          </figure>
-        </div>
-      </section>
-      -->
-
-      <!-- Outcome -->
-      <section class="detail-section">
-        <h2>The Outcome</h2>
-        <p>
-          The project resulted in an interactive web application
-          that brings the original room planning concept to life.
-          It combines my interests in technology, design, and
-          solving everyday problems through digital products.
-        </p>
-
-        <div class="cta-row">
-          <a
-            href="https://plan-your-3d-room.vercel.app/"
-            class="btn primary"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Explore the Project ↗
-          </a>
-        </div>
-      </section>
-
-      <!-- Reflection -->
-      <section class="detail-section">
-        <h2>What I Learned</h2>
-        <p>
-          One of my biggest takeaways from this project was
-          realizing how much goes into making something feel
-          simple to use. While there were plenty of features
-          I wanted to include, I had to think about which ones
-          would actually make the experience better for users.
-        </p>
-        <p>
-          I really enjoyed working on a project that combined
-          creativity with technical problem-solving, especially
-          because interior design is something I find interesting
-          outside of technology.
-        </p>
-        <p>
-          If I were to continue developing this project, I would
-          love to gather more user feedback, improve the accuracy
-          of room visualization, and explore more personalized
-          furniture and design recommendations.
-        </p>
-      </section>
-
-      <a href="../index.html#work" class="back-link bottom">
-        ← Back to Work
+      <a href="https://devpost.com/software/groundwork-ai" target="_blank" rel="noopener noreferrer">
+        View on Devpost ↗
       </a>
-    </article>
+
+    </div>
+
+    <!-- CONTEXT AND PROBLEM -->
+
+    <section class="case-section">
+
+      <h2>What can we do with the things we pass by every day?</h2>
+
+      <p>
+        Everyone's walked past a cracked sidewalk or hit a
+        pothole and not thought twice about it. At DubHacks,
+        my team started wondering if cities could catch
+        these earlier, and if AI could help.
+      </p>
+
+      <p>
+        There's already a ton of street-level imagery out
+        there. We wanted to see if we could use those photos
+        to spot damage without someone having to go out
+        and look or wait for a complaint.
+      </p>
+
+      <p>
+        We figured out pretty quickly that finding a crack
+        wasn't enough. Someone still has to know where it
+        is, whether the model got it right, and how soon
+        it needs fixing. So the project turned into a tool
+        for the people who actually take care of our streets,
+        with the model as one piece of it.
+      </p>
+
+    </section>
+
+    <!-- INFRASTRUCTURE PHOTOS -->
+
+    <div class="case-photo-grid">
+
+      <figure>
+
+        <img src="../img/groundwork/sidewalk-crack.jpeg" alt="A cracked section of sidewalk" loading="lazy">
+
+        <figcaption>
+          A cracked sidewalk.
+        </figcaption>
+
+      </figure>
+
+      <figure>
+
+        <img src="../img/groundwork/pothole.webp" alt="A pothole in a city street" loading="lazy">
+
+        <figcaption>
+          A pothole.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+    <!-- OPPORTUNITY -->
+
+    <section class="case-question">
+
+      <h2>
+        How might we turn existing street imagery into
+        useful information for city maintenance teams?
+      </h2>
+
+    </section>
+
+    <!-- PRODUCT OVERVIEW -->
+
+    <section class="case-section">
+
+      <h2>What we built</h2>
+
+      <p>
+        GroundWork AI finds likely potholes and sidewalk
+        cracks in street-level photos and shows them on
+        a dashboard.
+      </p>
+
+      <p>
+        We built it for city maintenance staff. The model
+        flags things, but a person decides what to do about
+        them, so the dashboard is set up around checking
+        detections instead of treating them as final.
+      </p>
+
+    </section>
+
+    <!-- PRODUCT FEATURES -->
+
+    <div class="case-overview-grid three">
+
+      <section class="case-overview-item">
+        <h2>Inspect</h2>
+        <p>
+          Look at conditions across an area and pull up
+          saved inspection maps.
+        </p>
+      </section>
+
+      <section class="case-overview-item">
+        <h2>Review</h2>
+        <p>
+          Open a detection to see where it is, what kind of
+          damage it is, and whether anyone has checked it yet.
+        </p>
+      </section>
+
+      <section class="case-overview-item">
+        <h2>Prioritize</h2>
+        <p>
+          Filter by priority and status to figure out what
+          to deal with first.
+        </p>
+      </section>
+
+    </div>
+
+    <!-- HOW IT WORKS -->
+
+    <section class="case-section">
+
+      <h2>From street photo to map pin</h2>
+
+      <p>
+        We pulled street-level photos and their coordinates
+        from the Mapillary API. A YOLO11 model looked for
+        potholes and cracks, FastAPI and SQLite stored and
+        served the results, and our React dashboard put
+        everything on a map.
+      </p>
+
+    </section>
+
+    <!-- DETECTION IMAGES -->
+
+    <div class="case-photo-grid">
+
+      <figure>
+
+        <img src="../img/groundwork/detection.png"
+          alt="Street-level imagery with bounding boxes around infrastructure damage detected by YOLO11" loading="lazy">
+
+        <figcaption>
+          What YOLO11 picked up in a street photo.
+        </figcaption>
+
+      </figure>
+
+      <figure>
+
+        <img src="../img/groundwork/geolocated.png"
+          alt="Infrastructure detections displayed at geographic locations on a map" loading="lazy">
+
+        <figcaption>
+          Detections plotted where the photos were taken.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+    <!-- MY CONTRIBUTIONS -->
+
+    <section class="case-section">
+
+      <h2>Making the model's output make sense</h2>
+
+      <p>
+        As frontend lead, my job was to take what the model
+        spit out and turn it into something a person could
+        click through and understand. I also helped connect
+        the backend APIs, so I had to understand the whole
+        pipeline, not only the screens I was building.
+      </p>
+
+    </section>
+
+    <!-- FRONTEND -->
+
+    <div class="case-split">
+
+      <div class="case-split-content">
+
+        <h3>Designing around the user's next decision</h3>
+
+        <p>
+          I built the dashboard in React and React Leaflet.
+          The main thing I designed for was moving between
+          the big picture (the whole map) and one specific
+          issue.
+        </p>
+
+        <p>
+          Every issue had to show its location, damage type,
+          priority, and review status. I split that up between
+          map markers, issue cards, and filters, so you see
+          the overview first and get the details when you
+          click in.
+        </p>
+
+        <p>
+          The filters let you pull up exactly what you need,
+          like everything still Pending, or every Critical
+          issue that doesn't have a work order yet.
+        </p>
+
+      </div>
+
+      <figure>
+
+        <img src="../img/groundwork/issue-details.png" style="max-width: 200px; margin: 0 auto;"
+          alt="GroundWork AI filter panel with options for ZIP code, repair priority, issue type, review status, and work order status" loading="lazy">
+
+        <figcaption>
+          Filtering by priority, issue type, and review status.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+    <!-- BACKEND -->
+
+    <div class="case-split reverse">
+
+      <div class="case-split-content">
+
+        <h3>Getting the data to the screen</h3>
+
+        <p>
+          On the backend, I helped connect the street photos,
+          location data, and detection results to the
+          dashboard through our APIs.
+        </p>
+
+        <p>
+          A lot of that was figuring out what each part of
+          the UI needed. A map marker only needs coordinates,
+          but an issue card also needs the damage type,
+          priority, and review status. Working that out made
+          it easier for the frontend and backend to agree on
+          what data to send.
+        </p>
+
+      </div>
+
+      <figure>
+
+        <img src="../img/groundwork/api-workflow.png"
+          alt="System architecture diagram showing Mapillary API, YOLO11, FastAPI, SQLite, and the React dashboard"
+          loading="lazy">
+
+        <figcaption>
+          How the pieces connect.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+    <!-- DESIGN DECISIONS -->
+
+    <section class="case-question">
+
+      <h2>What does someone actually need to see?</h2>
+
+    </section>
+
+    <!-- PRIORITY LEVELS -->
+
+    <section class="case-section">
+
+      <h2>Not every pothole needs the same amount of attention</h2>
+
+      <p>
+        Someone looking at a whole neighborhood doesn't
+        need every detail on every crack. They need to see
+        what's going on overall and know where to look first.
+      </p>
+
+      <p>
+        Every issue gets a priority: Critical, Medium, or
+        Low. New detections start as Unassigned until someone
+        reviews them. I showed priority as colored map
+        markers and as labels on the issue cards.
+      </p>
+
+      <div class="case-priorities">
+
+        <div class="case-priority">
+          <span class="priority-dot critical"></span>
+          Critical
+        </div>
+
+        <div class="case-priority">
+          <span class="priority-dot medium"></span>
+          Medium
+        </div>
+
+        <div class="case-priority">
+          <span class="priority-dot low"></span>
+          Low
+        </div>
+
+      </div>
+
+      <p>
+        That way you can glance at the map and see where
+        the urgent stuff is without opening every detection.
+      </p>
+
+      <p>
+        Priority isn't only about how big the damage is.
+        A crack on a busy sidewalk can matter more than a
+        bigger one on a quiet street. That's why the model
+        doesn't set priority on its own. A reviewer does.
+      </p>
+
+    </section>
+
+
+    <!-- HUMAN REVIEW -->
+
+    <div class="case-split">
+
+      <div class="case-split-content">
+
+        <h3>The model flags it, a person makes the call</h3>
+
+        <p>
+          Just because the model detects something doesn't
+          mean it needs fixing. Models get things wrong, and
+          one photo doesn't tell you everything.
+        </p>
+
+        <p>
+          So every detection starts as Pending with no
+          priority. A reviewer looks at the photo and the
+          model's confidence score, fixes the location if
+          needed, sets a priority, and marks it Verified.
+        </p>
+
+        <p>
+          The dashboard has three roles: reviewers check
+          detections, coordinators open work orders once
+          something is verified, and crews handle the repair.
+        </p>
+
+        <p>
+          We wanted the AI to help maintenance staff do
+          their jobs, not make the decisions for them.
+        </p>
+
+      </div>
+
+      <figure>
+
+        <img src="../img/groundwork/issue-cards.png"
+          alt="GroundWork AI review panel showing model confidence, location, repair priority, work order status, and review status" loading="lazy">
+
+        <figcaption>
+          Where a reviewer fixes the location, sets the
+          priority, and updates the review status.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- COLLABORATION -->
+
+    <section class="case-section">
+
+      <h2>Four people, 36 hours</h2>
+
+      <p>
+        Our ML, backend, and frontend work all depended on
+        each other. What I could show on the dashboard
+        depended on what the model could detect and what
+        the backend could send, so I couldn't build the map
+        or the issue cards on my own.
+      </p>
+
+      <p>
+        We focused on making the whole flow work end to end,
+        from a street photo all the way to a work order. My
+        favorite part was seeing everyone's pieces come
+        together at the end.
+      </p>
+
+    </section>
+
+    <!-- TEAM PHOTO -->
+
+    <figure class="case-team-photo" style="max-width: 420px;">
+
+      <img src="../img/groundwork/team.png" alt="The GroundWork AI team at DubHacks 2026" loading="lazy">
+
+      <figcaption>
+        The GroundWork AI team!
+      </figcaption>
+
+    </figure>
+
+
+
+    <!-- REFLECTION -->
+
+    <section class="case-section case-reflection">
+
+      <h2>If we kept building</h2>
+
+      <p>
+        <strong>Talk to the people who'd use it.</strong>
+        I'd start with city maintenance staff: how they find
+        and prioritize repairs today, and whether this would
+        actually save them time or just be one more tool.
+      </p>
+
+      <p>
+        <strong>Define what priority really means.</strong>
+        A small crack on a busy sidewalk might matter more
+        than a bigger one on a quiet street, so I'd work with
+        crews on clear criteria for each level.
+      </p>
+
+      <p>
+        <strong>Find out where the model gets it wrong.</strong>
+        Testing on different road surfaces, lighting, and
+        neighborhoods would show when people can trust it
+        and when they need to double check.
+      </p>
+
+      <p>
+        <strong>Do more with work orders.</strong>
+        Right now a coordinator can open one once an issue is
+        verified. Next I'd add assigning it to a crew,
+        tracking progress, and a history of what's been fixed.
+      </p>
+
+      <h3>What I took away</h3>
+
+      <p>
+        Working on both ends showed me how much the frontend
+        depends on decisions made somewhere else. Under a
+        36-hour deadline, it really helps to understand
+        everyone else's piece and not only your own.
+      </p>
+
+      <p>
+        It's also easy to get excited about the AI part. The
+        part I ended up caring about most was what someone
+        does after the model finds a crack. That's where most
+        of my decisions on this project came from, and it's a
+        big reason I'm interested in product management.
+      </p>
+
+    </section>
+
+    <!-- NEXT PROJECT -->
+
+    <nav class="case-navigation" aria-label="Project navigation">
+
+      <a href="../index.html#work" class="case-nav-link">
+
+        <span>← Back to</span>
+        <strong>All Projects</strong>
+
+      </a>
+
+      <a href="room-planner.html" class="case-nav-link case-next">
+
+        <span>Next project →</span>
+        <strong>3D Room Planner</strong>
+
+      </a>
+
+    </nav>
+
   </main>
+
+  <!-- FOOTER -->
 
   <footer class="site-footer" id="contact">
 
@@ -392,15 +666,11 @@
 
     <div class="footer-links">
 
-      <a href="mailto:savannahlee3177@gmail.com"
-        class="btn primary">
+      <a href="mailto:savannahlee3177@gmail.com" class="btn primary">
         Email me
       </a>
 
-      <a href="https://www.linkedin.com/in/slee3177/"
-        class="btn ghost"
-        target="_blank"
-        rel="noopener noreferrer">
+      <a href="https://www.linkedin.com/in/slee3177/" class="btn ghost" target="_blank" rel="noopener noreferrer">
         LinkedIn ↗
       </a>
 
@@ -409,5 +679,7 @@
   </footer>
 
   <script src="../script.js"></script>
+
 </body>
+
 </html>
