@@ -40,7 +40,7 @@ html {
 }
 
 body {
-  font-family: "Inter", system-ui, sans-serif;
+  font-family: "Instrument Sans", system-ui, sans-serif;
   background: var(--bg);
   color: var(--ink);
   line-height: 1.6;
@@ -61,7 +61,7 @@ h1,
 h2,
 h3 {
   color: var(--deep-blue);
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-weight: 600;
   line-height: 1.2;
 }
@@ -101,7 +101,7 @@ img {
 }
 
 .logo {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 1.4rem;
   font-weight: 600;
   text-decoration: none;
@@ -499,7 +499,7 @@ a.card-clickable:hover .card-link {
 }
 
 .stat-num {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 2.2rem;
   font-weight: 600;
   color: var(--deep-blue);
@@ -799,7 +799,7 @@ a.card-clickable:hover .card-link {
 
 .story-chapter h3,
 .story-content > h3 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 1.55rem;
   font-weight: 500;
   line-height: 1.3;
@@ -1608,7 +1608,7 @@ a.role-link:hover .read-more {
   height: 48px;
   border-radius: 50%;
   background: var(--sage);
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 1.2rem;
   font-weight: 600;
   color: var(--deep-blue);
@@ -1681,7 +1681,7 @@ a.role-link:hover .read-more {
 }
 
 .deliverable-num {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 1.8rem;
   font-weight: 600;
   color: var(--accent-text);
@@ -1752,7 +1752,7 @@ a.role-link:hover .read-more {
 }
 
 .footer-thanks {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-weight: 600;
   font-size: clamp(2rem, 4.5vw, 3rem);
   line-height: 1.2;
@@ -2261,7 +2261,7 @@ button:focus-visible {
 }
 
 .case-eyebrow {
-  font-family: "Inter", sans-serif;
+  font-family: "Instrument Sans", system-ui, sans-serif;
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -2272,7 +2272,7 @@ button:focus-visible {
 
 .case-hero h1 {
   max-width: 850px;
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: clamp(2.8rem, 5.5vw, 4.5rem);
   font-weight: 500;
   line-height: 1.12;
@@ -2342,7 +2342,7 @@ button:focus-visible {
 
 .case-placeholder::before {
   content: "+";
-  font-family: "Inter", sans-serif;
+  font-family: "Instrument Sans", system-ui, sans-serif;
   font-size: 1.75rem;
   font-weight: 300;
   color: var(--deep-blue);
@@ -2350,7 +2350,7 @@ button:focus-visible {
 }
 
 .case-placeholder span {
-  font-family: "Inter", sans-serif;
+  font-family: "Instrument Sans", system-ui, sans-serif;
   font-size: 0.8rem;
   font-weight: 500;
   color: var(--deep-blue);
@@ -2398,7 +2398,7 @@ button:focus-visible {
 }
 
 .case-meta-item h2 {
-  font-family: "Inter", sans-serif;
+  font-family: "Instrument Sans", system-ui, sans-serif;
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.08em;
@@ -2408,7 +2408,7 @@ button:focus-visible {
 }
 
 .case-meta-item p {
-  font-family: "Inter", sans-serif;
+  font-family: "Instrument Sans", system-ui, sans-serif;
   font-size: 0.88rem;
   font-weight: 500;
   line-height: 1.7;
@@ -2421,7 +2421,7 @@ button:focus-visible {
 ======================================== */
 
 .case-label {
-  font-family: "Inter", sans-serif;
+  font-family: "Instrument Sans", system-ui, sans-serif;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -2451,7 +2451,7 @@ button:focus-visible {
 }
 
 .case-overview-item h2 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: clamp(1.5rem, 2.5vw, 1.9rem);
   font-weight: 500;
   line-height: 1.3;
@@ -2480,7 +2480,7 @@ button:focus-visible {
 }
 
 .case-section h2 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: clamp(1.85rem, 3.5vw, 2.5rem);
   font-weight: 500;
   line-height: 1.25;
@@ -2490,7 +2490,7 @@ button:focus-visible {
 }
 
 .case-section h3 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 1.35rem;
   font-weight: 500;
   line-height: 1.4;
@@ -2580,7 +2580,7 @@ button:focus-visible {
 .case-question h2 {
   max-width: 780px;
   margin: 0 auto;
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: clamp(1.9rem, 3.8vw, 2.8rem);
   font-weight: 400;
   font-style: italic;
@@ -2600,7 +2600,7 @@ button:focus-visible {
 }
 
 .case-opportunity h2 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: clamp(1.6rem, 3vw, 2rem);
   font-weight: 500;
   line-height: 1.5;
@@ -2627,7 +2627,7 @@ button:focus-visible {
 }
 
 .case-split-content h3 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: clamp(1.6rem, 3vw, 2.15rem);
   font-weight: 500;
   line-height: 1.3;
@@ -2735,7 +2735,7 @@ button:focus-visible {
 
 .case-impact-item strong {
   display: block;
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: clamp(2.5rem, 5vw, 3.75rem);
   font-weight: 500;
   line-height: 1.15;
@@ -2793,7 +2793,7 @@ button:focus-visible {
 }
 
 .case-reflection h3 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 1.4rem;
   font-weight: 500;
   line-height: 1.4;
@@ -2827,14 +2827,14 @@ button:focus-visible {
 }
 
 .case-nav-link span {
-  font-family: "Inter", sans-serif;
+  font-family: "Instrument Sans", system-ui, sans-serif;
   font-size: 0.75rem;
   font-weight: 400;
   color: var(--muted);
 }
 
 .case-nav-link strong {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Newsreader", Georgia, serif;
   font-size: 1.4rem;
   font-weight: 500;
   color: var(--deep-blue);
