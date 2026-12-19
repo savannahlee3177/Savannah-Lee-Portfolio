@@ -3215,26 +3215,19 @@ button:focus-visible {
   }
 }
 
-/* Single team photo */
+/* HOMEPAGE PROJECT CARD SIZING */
 
-.case-team-photo {
-  width: 100%;
-  max-width: 650px;
-  margin: 0 auto 4rem;
+#work .cards {
+  align-items: stretch;
+  grid-auto-rows: 1fr;
 }
 
-.case-team-photo img {
+#work .card-thumb {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: auto;
-  object-fit: contain;
-  border-radius: 6px;
-}
-
-.case-team-photo figcaption {
-  margin-top: 0.75rem;
-  text-align: center;
-  font-size: 0.85rem;
-  color: var(--muted);
+  aspect-ratio: 16 / 10;
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: center;
 }

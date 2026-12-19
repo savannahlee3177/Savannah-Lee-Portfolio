@@ -1,385 +1,835 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>3D Room Planner | Savannah Lee</title>
-  <meta name="description" content="An interactive 3D room planning tool that makes interior design more accessible and personalized." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
-  <link rel="icon" type="image/png" href="img/favicon.png" />
+
+  <meta name="description"
+    content="An interactive room planning tool that transforms 2D floor plans into customizable 3D spaces.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" href="../img/favicon.png">
 </head>
 
-<body>
+<body class="case-study-page">
+
+  <!-- NAVIGATION -->
+
   <header class="nav">
-    <a href="#top" class="logo">SL</a>
-    <nav>
-      <a href="about.html">About</a>
-      <a href="#work">Projects</a>
-      <a href="leadership.html">Leadership</a>
-      <a href="files/resume.pdf"
-         class="nav-resume" target="_blank"
-         rel="noopener noreferrer">Resume ↗</a>
+
+    <a href="../index.html" class="logo">SL</a>
+
+    <nav aria-label="Main navigation">
+      <a href="../about.html">About</a>
+      <a href="../index.html#work" class="current">Projects</a>
+      <a href="../leadership.html">Experience</a>
+
+      <a href="../files/resume.pdf" class="nav-resume"
+        target="_blank" rel="noopener noreferrer">
+        Resume ↗
+      </a>
     </nav>
+
   </header>
 
-  <main>
-    <article class="detail">
-      <a href="../index.html#work" class="back-link">← Back to Work</a>
+  <main class="case-study">
 
-      <!-- Project Introduction -->
-      <header class="detail-header">
-        <p class="eyebrow">November 2026 · Product Design &amp; Development</p>
-        <h1>3D Room Planner</h1>
-        <p class="detail-lede">
-          An interactive design tool that transforms 2D floor plans
-          into customizable 3D spaces, making it easier to visualize,
-          furnish, and personalize a room before making purchases.
-        </p>
-      </header>
+    <a href="../index.html#work" class="case-back">
+      ← Back to projects
+    </a>
 
-      <!-- Project Overview -->
-      <dl class="facts">
-        <div>
-          <dt>My role</dt>
-          <dd>Product Designer &amp; Developer</dd>
-        </div>
-        <div>
-          <dt>Team</dt>
-          <dd>
-            <p>Samantha Oh · Backend</p>
-            <p>Jayden Salman · Full-Stack</p>
-            <p>Nitya Shankar · UI/UX</p>
-          </dd>
-        </div>
-        <div>
-          <dt>Timeline</dt>
-          <dd>Fall 2026</dd>
-        </div>
-        <div>
-          <dt>Skills</dt>
-          <dd>
-            Frontend Development · UI/UX Design ·
-            Information Architecture · Interactive Development ·
-            Spatial Visualization
-          </dd>
-        </div>
-      </dl>
 
-      <!-- Project Cover -->
-      <figure class="detail-hero">
-        <img
-          class="thumb-2-img"
-          src="../img/room-planner.png"
-          alt="Interactive 3D Room Planner interface"
-        />
-      </figure>
+    <!-- PROJECT HERO -->
 
-      <div class="cta-row">
-        <a
-          href="https://plan-your-3d-room.vercel.app/"
-          class="btn primary"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Try It Out ↗
+    <section class="case-hero">
+
+      <p class="case-eyebrow">
+        3D Room Planner · Fall 2026
+      </p>
+
+      <h1>Making it easier to imagine a space of your own</h1>
+
+      <p class="case-subtitle">
+        An interactive room planning tool that transforms
+        2D floor plans into customizable 3D spaces,
+        allowing users to visualize, personalize, save,
+        and share their room designs.
+      </p>
+
+      <div class="case-links case-links-center">
+
+        <a href="https://plan-your-3d-room.vercel.app/"
+          target="_blank" rel="noopener noreferrer">
+          Try the Room Planner ↗
         </a>
+
       </div>
 
-      <!-- The Problem -->
-      <section class="detail-section">
-        <h2>The Problem</h2>
+    </section>
+
+
+    <!-- COVER IMAGE -->
+
+    <figure class="case-cover">
+
+      <img src="../img/room-planner/homepage.png"
+        alt="Interactive 3D Room Planner application">
+
+      <figcaption>
+        A look at our interactive room planning application.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- PROJECT DETAILS -->
+
+    <section class="case-meta" aria-label="Project details">
+
+      <div class="case-meta-item">
+        <h2>Timeline</h2>
+        <p>Fall 2026</p>
+      </div>
+
+      <div class="case-meta-item">
+        <h2>Role</h2>
+        <p>Product Designer &amp; Developer</p>
+      </div>
+
+      <div class="case-meta-item">
+        <h2>Team</h2>
+        <p>3 people</p>
+      </div>
+
+      <div class="case-meta-item">
+        <h2>Skills &amp; Tools</h2>
         <p>
-          Furnishing a new space can be exciting, but figuring out
-          what actually fits is often frustrating. Between measuring
-          rooms, comparing furniture dimensions, and imagining how
-          everything will look together, it can be difficult to make
-          confident design decisions before purchasing anything.
+          Three.js, Frontend Development,
+          UI/UX Design, Spatial Visualization
         </p>
+      </div>
+
+    </section>
+
+
+    <!-- PROJECT SUMMARY -->
+
+    <div class="case-overview-grid three">
+
+      <section class="case-overview-item">
+
+        <p class="case-label">Problem</p>
+
+        <h2>It's hard to picture what fits</h2>
+
         <p>
-          This is especially challenging for students, renters,
-          and people moving into new spaces who may have limited
-          budgets or access to professional interior design tools.
-          Many traditional floor plans also make it difficult to
-          visualize how a room will feel in real life.
+          Traditional floor plans don't always give people
+          a good sense of how a room will actually look
+          or feel.
         </p>
-        <p>
-          The goal was to create an approachable room planning
-          experience that allows users to experiment with their
-          spaces, explore different layouts, and make more informed
-          decisions about furniture and decor.
-        </p>
+
       </section>
 
-      <!-- My Contributions -->
-      <section class="detail-section">
-        <h2>My Contributions</h2>
-        <ul class="detail-list">
-          <li>
-            Designed and developed the overall website structure,
-            organizing the application's layout, navigation, and
-            user flow.
-          </li>
-          <li>
-            Implemented interactive room selection, allowing users
-            to select and work with individual rooms within a
-            floor plan.
-          </li>
-          <li>
-            Developed interactive wall functionality to support
-            room customization and spatial visualization.
-          </li>
-          <li>
-            Refined room dimension estimates to improve the
-            accuracy and proportions of the 3D visualization.
-          </li>
-          <li>
-            Collaborated with a four-person team to integrate
-            individual features into a cohesive and functional
-            web application.
-          </li>
-        </ul>
-      </section>
+      <section class="case-overview-item">
 
-      <!-- Process -->
-      <section class="detail-section">
-        <h2>Process</h2>
+        <p class="case-label">My Role</p>
+
+        <h2>Making the experience interactive</h2>
+
         <p>
-          The project started with a simple question: how can we
-          make designing a room less overwhelming and more fun?
+          I worked on room selection, interactive walls,
+          room dimensions, and the overall structure
+          of the website.
         </p>
 
-        <ol class="process-list">
-          <li class="process-step">
-            <span class="process-num">01</span>
-            <div>
-              <h3>Identifying the Problem</h3>
-              <p>
-                Explored the challenges of planning a room using
-                traditional floor plans, furniture measurements,
-                and online shopping. The focus was on making
-                spatial planning easier for everyday users.
-              </p>
-            </div>
-          </li>
-
-          <li class="process-step">
-            <span class="process-num">02</span>
-            <div>
-              <h3>Defining the User Experience</h3>
-              <p>
-                Planned a user journey that takes users from
-                providing their room information to visualizing
-                and customizing their space. The goal was to
-                minimize unnecessary steps and make the experience
-                approachable for first-time users.
-              </p>
-            </div>
-          </li>
-
-          <li class="process-step">
-            <span class="process-num">03</span>
-            <div>
-              <h3>Designing the Product</h3>
-              <p>
-                Prioritized interactive 3D visualization, room
-                customization, and furniture placement as core
-                features. The design focused on giving users
-                creative freedom without overwhelming them
-                with complicated controls.
-              </p>
-            </div>
-          </li>
-
-          <li class="process-step">
-            <span class="process-num">04</span>
-            <div>
-              <h3>Bringing the Idea to Life</h3>
-              <p>
-                Turned the product concept into an interactive
-                web application, bringing room planning and
-                interior design together in one experience.
-              </p>
-            </div>
-          </li>
-        </ol>
       </section>
 
-      <!-- Key Decisions -->
-      <section class="detail-section">
-        <h2>Key Decisions</h2>
+      <section class="case-overview-item">
 
-        <div class="decision">
-          <h3>Making Interior Design More Accessible</h3>
-          <p>
-            Rather than designing for professional interior
-            designers, the focus was on everyday users who
-            want to plan their spaces without needing experience
-            with complicated 3D modeling software.
-          </p>
-        </div>
+        <p class="case-label">Result</p>
 
-        <div class="decision">
-          <h3>Balancing Creativity with Practicality</h3>
-          <p>
-            A room should look good, but it also needs to work
-            in real life. Room dimensions and furniture sizing
-            were important considerations alongside aesthetics
-            and personalization.
-          </p>
-        </div>
+        <h2>From floor plan to personalized space</h2>
 
-        <div class="decision">
-          <h3>Giving Users Creative Control</h3>
-          <p>
-            Instead of limiting users to predetermined layouts,
-            the product was designed around experimentation,
-            allowing users to explore different arrangements
-            and discover what works best for their space.
-          </p>
-        </div>
-      </section>
-
-      <!-- Key Features -->
-      <section class="detail-section">
-        <h2>Key Features</h2>
         <p>
-          The product brings together visualization, customization,
-          and practical room planning to make designing a space
-          a more interactive experience.
+          We built an application that lets users turn
+          floor plans into interactive 3D rooms that
+          they can customize, save, and share.
         </p>
 
-        <div class="deliverables">
-          <div class="deliverable-card">
-            <span class="deliverable-num">01</span>
-            <h3>Interactive 3D Visualization</h3>
-            <p>
-              Visualize a room in three dimensions to better
-              understand its layout, proportions, and available
-              space.
-            </p>
-          </div>
-
-          <div class="deliverable-card">
-            <span class="deliverable-num">02</span>
-            <h3>Customizable Room Layouts</h3>
-            <p>
-              Personalize room dimensions and layouts to reflect
-              the space users are actually working with.
-            </p>
-          </div>
-
-          <div class="deliverable-card">
-            <span class="deliverable-num">03</span>
-            <h3>Furniture &amp; Decor Placement</h3>
-            <p>
-              Experiment with different furniture arrangements
-              and decorative elements before committing to
-              purchases.
-            </p>
-          </div>
-
-          <div class="deliverable-card">
-            <span class="deliverable-num">04</span>
-            <h3>Personalized Design Guidance</h3>
-            <p>
-              Explore design ideas that consider individual
-              preferences, room constraints, and practical
-              furnishing needs.
-            </p>
-          </div>
-        </div>
       </section>
 
-      <!-- Product Showcase -->
-      <!--
-      Uncomment this section when you have screenshots
-      of your actual application.
+    </div>
 
-      <section class="detail-section">
-        <h2>A Look at the Product</h2>
 
-        <div class="gallery">
-          <figure>
-            <img
-              src="../img/room-upload.jpg"
-              alt="Room setup interface"
-            />
-            <figcaption>Creating a new room</figcaption>
-          </figure>
+    <!-- THE PROBLEM -->
 
-          <figure>
-            <img
-              src="../img/room-visualization.jpg"
-              alt="Interactive 3D room visualization"
-            />
-            <figcaption>Exploring the 3D space</figcaption>
-          </figure>
+    <section class="case-section">
 
-          <figure>
-            <img
-              src="../img/room-furniture.jpg"
-              alt="Furniture customization interface"
-            />
-            <figcaption>Customizing furniture and layout</figcaption>
-          </figure>
-        </div>
+      <h2>Will that couch actually fit?</h2>
+
+      <p>
+        Furnishing a new space is exciting, but figuring
+        out what actually fits can be frustrating.
+        Between looking at floor plans, measuring furniture,
+        and trying to imagine everything together,
+        there's a lot of guesswork involved.
+      </p>
+
+      <p>
+        We wanted to make this process easier, especially
+        for students, renters, and people moving into
+        new spaces who may not have experience with
+        interior design or 3D modeling software.
+      </p>
+
+    </section>
+
+
+    <!-- PROBLEM IMAGES -->
+
+    <div class="case-photo-grid">
+
+      <figure>
+        <img src="../img/room-planner/floor-plan.png"
+          alt="Traditional apartment floor plan"
+          loading="lazy">
+
+        <figcaption>
+          A flat floor plan can make it difficult to
+          visualize the actual space.
+        </figcaption>
+
+      </figure>
+
+      <figure>
+        <img src="../img/room-planner/inspo.jpg"
+          alt="Furniture and interior design inspiration"
+          loading="lazy">
+
+        <figcaption>
+          Finding inspiration is easy, but figuring out
+          how everything fits together is harder.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- DESIGN QUESTION -->
+
+    <section class="case-question">
+
+      <h2>
+        How might we make visualizing and personalizing
+        a new space easier without requiring experience
+        in 3D modeling?
+      </h2>
+
+    </section>
+
+
+    <!-- WHAT WE BUILT -->
+
+    <section class="case-section">
+
+      <h2>What we built</h2>
+
+      <p>
+        Our team created a web application that turns
+        2D floor plans into interactive 3D spaces.
+        Users can explore individual rooms, experiment
+        with different arrangements, and save their
+        designs to revisit later.
+      </p>
+
+    </section>
+
+    <div class="case-overview-grid three">
+
+      <section class="case-overview-item">
+
+        <h2>Visualize</h2>
+
+        <p>
+          Transform a floor plan into an interactive
+          3D environment and explore individual rooms.
+        </p>
+
       </section>
-      -->
 
-      <!-- Outcome -->
-      <section class="detail-section">
-        <h2>The Outcome</h2>
+      <section class="case-overview-item">
+
+        <h2>Customize</h2>
+
         <p>
-          The project resulted in an interactive web application
-          that brings the original room planning concept to life.
-          It combines my interests in technology, design, and
-          solving everyday problems through digital products.
+          Experiment with furniture placement, walls,
+          and room arrangements to personalize a space.
         </p>
 
-        <div class="cta-row">
-          <a
-            href="https://plan-your-3d-room.vercel.app/"
-            class="btn primary"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Explore the Project ↗
-          </a>
-        </div>
       </section>
 
-      <!-- Reflection -->
-      <section class="detail-section">
-        <h2>What I Learned</h2>
+      <section class="case-overview-item">
+
+        <h2>Save &amp; Share</h2>
+
         <p>
-          One of my biggest takeaways from this project was
-          realizing how much goes into making something feel
-          simple to use. While there were plenty of features
-          I wanted to include, I had to think about which ones
-          would actually make the experience better for users.
+          Save and share room designs, or import and
+          export JSON files to continue working on
+          previous layouts.
         </p>
-        <p>
-          I really enjoyed working on a project that combined
-          creativity with technical problem-solving, especially
-          because interior design is something I find interesting
-          outside of technology.
-        </p>
-        <p>
-          If I were to continue developing this project, I would
-          love to gather more user feedback, improve the accuracy
-          of room visualization, and explore more personalized
-          furniture and design recommendations.
-        </p>
+
       </section>
 
-      <a href="../index.html#work" class="back-link bottom">
-        ← Back to Work
+    </div>
+
+
+    <!-- PRODUCT PREVIEW -->
+
+    <figure class="case-cover">
+
+      <img src="../img/room-planner/homepage.png"
+        alt="Full preview of the 3D Room Planner interface"
+        loading="lazy">
+
+      <figcaption>
+        Exploring and customizing a space within
+        our application.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- TECHNICAL PROCESS -->
+
+    <section class="case-section">
+
+      <h2>From 2D floor plans to 3D rooms</h2>
+
+      <p>
+        One of the biggest technical challenges was
+        figuring out how to turn a flat floor plan
+        into an interactive 3D environment.
+      </p>
+
+      <p>
+        Our application detects walls within a 2D floor
+        plan and uses that information to reconstruct
+        the space. We then use Three.js to render
+        the room in 3D, allowing users to explore
+        and interact with the generated environment.
+      </p>
+
+      <p>
+        Rather than having users manually recreate their
+        rooms, we wanted to make the transition from
+        a floor plan to a usable 3D space as seamless
+        as possible.
+      </p>
+
+    </section>
+
+
+    <!-- ILLUSTRATIVE WORKFLOW -->
+
+    <figure class="case-cover">
+
+      <img src="../img/room-planner/workflow.png"
+        alt="Illustrative workflow showing a 2D floor plan,
+        wall detection, and the resulting Three.js 3D room"
+        loading="lazy">
+
+      <figcaption>
+        How a 2D floor plan becomes an interactive 3D room.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- TECHNICAL WORKFLOW DETAILS -->
+
+    <div class="case-overview-grid three">
+
+      <section class="case-overview-item">
+
+        <h2>01. Floor Plan</h2>
+
+        <p>
+          The application starts with a 2D floor plan
+          that represents the layout of the space.
+        </p>
+
+      </section>
+
+      <section class="case-overview-item">
+
+        <h2>02. Wall Detection</h2>
+
+        <p>
+          Walls are detected within the floor plan
+          to identify the structure and boundaries
+          of the space.
+        </p>
+
+      </section>
+
+      <section class="case-overview-item">
+
+        <h2>03. Three.js Rendering</h2>
+
+        <p>
+          The detected structure is used to generate
+          an interactive 3D environment with Three.js.
+        </p>
+
+      </section>
+
+    </div>
+
+
+    <!-- MY CONTRIBUTIONS -->
+
+    <section class="case-section">
+
+      <p class="case-label">My Contributions</p>
+
+      <h2>Bringing the interactive experience to life</h2>
+
+      <p>
+        My main focus was developing the interactive
+        parts of the application and making the room
+        planning experience easier to navigate.
+        I worked on room selection, interactive walls,
+        room dimensions, and the overall website structure.
+      </p>
+
+    </section>
+
+
+    <!-- CONTRIBUTION 1: ROOM SELECTION -->
+
+    <div class="case-split">
+
+      <div class="case-split-content">
+
+        <h3>Working with one room at a time</h3>
+
+        <p>
+          I developed the interactive room selection
+          feature, allowing users to select individual
+          rooms within their floor plan and customize
+          them separately.
+        </p>
+
+        <p>
+          Rather than having users work with an entire
+          floor plan at once, I wanted to make it easy
+          to move between rooms and focus on smaller spaces.
+        </p>
+
+      </div>
+
+      <figure>
+        <img src="../img/room-planner/room-selection.png"
+          alt="Interactive room selection within a floor plan"
+          loading="lazy">
+
+        <figcaption>
+          Selecting an individual room to explore
+          and customize.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- CONTRIBUTION 2: INTERACTIVE WALLS -->
+
+    <div class="case-split reverse">
+
+      <div class="case-split-content">
+
+        <h3>Making the space feel more realistic</h3>
+
+        <p>
+          I worked on the interactive wall functionality
+          and refined room dimension estimates to improve
+          the accuracy of the 3D visualization.
+        </p>
+
+        <p>
+          Getting the proportions right was important
+          because even small differences in dimensions
+          can affect how users visualize and arrange
+          their space.
+        </p>
+
+      </div>
+
+      <figure>
+
+        <img src="../img/room-planner/3d-view.png"
+          alt="Interactive walls and room dimensions in 3D"
+          loading="lazy">
+
+        <figcaption>
+          Working with walls and room proportions in 3D.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- CONTRIBUTION 3: WEBSITE STRUCTURE -->
+
+    <div class="case-split">
+
+      <div class="case-split-content">
+
+        <h3>Connecting the different parts of the experience</h3>
+
+        <p>
+          I also worked on the overall website structure,
+          organizing the layout and thinking through how
+          users would move from uploading a floor plan
+          to exploring and customizing their rooms.
+        </p>
+
+        <p>
+          Since we were working on different features
+          as a team, a big part of this was making sure
+          everything felt like one application rather
+          than a collection of separate tools.
+        </p>
+
+      </div>
+
+      <figure>
+
+        <img src="../img/room-planner/userflow.png"
+          alt="Overall layout of the Room Planner application"
+          loading="lazy">
+
+        <figcaption>
+          Bringing the different features together
+          in one interface.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- PRODUCT FEATURES -->
+
+    <section class="case-section">
+
+      <p class="case-label">Product Features</p>
+
+      <h2>Making a space your own</h2>
+
+      <p>
+        Beyond generating a 3D room, we wanted users
+        to have the freedom to experiment with different
+        layouts and personalize their spaces without
+        needing to start over each time.
+      </p>
+
+    </section>
+
+    <div class="case-photo-grid">
+
+      <figure>
+
+        <img src="../img/room-planner/furniture.png"
+          alt="Furniture customization within the 3D room"
+          loading="lazy">
+
+        <figcaption>
+          Experimenting with different furniture
+          arrangements.
+        </figcaption>
+
+      </figure>
+
+      <figure>
+
+        <img src="../img/room-planner/customized-room.png"
+          alt="A personalized 3D room layout"
+          loading="lazy">
+
+        <figcaption>
+          Exploring how different elements work
+          together in a space.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- SAVE AND SHARE -->
+
+    <section class="case-section">
+
+      <h2>A design doesn't have to end in one session</h2>
+
+      <p>
+        Room planning is something people often come
+        back to over time. We included save and share
+        functionality so users could revisit their
+        designs and share their ideas with others.
+      </p>
+
+      <p>
+        The application also supports importing and
+        exporting designs as JSON files, allowing users
+        to continue working on previously saved layouts
+        without starting from scratch.
+      </p>
+
+    </section>
+
+    <div class="case-photo-grid">
+
+      <figure>
+
+        <img src="../img/room-planner/saved-space.png"
+          alt="Options for saving and sharing room designs"
+          loading="lazy">
+
+
+        <figcaption>
+          Saving and sharing personalized room designs.
+        </figcaption>
+
+      </figure>
+
+      <figure>
+
+        <img src="../img/room-planner/json.png"
+          alt="JSON file import and export functionality"
+          loading="lazy">
+
+        <figcaption>
+          Importing and exporting room design data.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- TEAM COLLABORATION -->
+
+    <section class="case-section">
+
+      <h2>Building it together</h2>
+
+      <p>
+        Our team brought together different strengths in
+        development and design. Since the floor plan
+        processing, 3D visualization, and interface all
+        depended on each other, communication was a big
+        part of making everything work together.
+      </p>
+
+      <p>
+        My favorite part was seeing the individual features
+        we had been working on come together into something
+        we could actually use.
+      </p>
+
+    </section>
+
+    <div class="case-overview-grid three">
+
+      <section class="case-overview-item">
+
+        <h2>Savannah Lee</h2>
+
+        <p>Product Design &amp; Development</p>
+
+      </section>
+
+      <section class="case-overview-item">
+
+        <h2>Samantha Oh</h2>
+
+        <p>Backend Development</p>
+
+      </section>
+
+      <section class="case-overview-item">
+
+        <h2>Jayden Salman</h2>
+
+        <p>Full-Stack Development</p>
+
+      </section>
+
+    </div>
+
+
+    <!-- TEAM IMAGE -->
+
+    <figure class="case-cover">
+
+      <img src="../img/room-planner/team.jpg"
+        alt="The 3D Room Planner project team"
+        loading="lazy">
+
+
+      <figcaption>
+        The team behind 3D Room Planner.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- FUTURE IMPROVEMENTS -->
+
+    <section class="case-section case-reflection">
+
+      <h2>If we kept building</h2>
+
+      <p>
+        <strong>Improve floor plan detection.</strong>
+        We'd love to make wall detection more reliable
+        across different floor plan styles and layouts,
+        so users could work with a wider variety of spaces.
+      </p>
+
+      <p>
+        <strong>Connect room designs to real products.</strong>
+        We'd like to integrate furniture retailer APIs
+        so users could paste product links or browse real
+        furniture directly within the application. This
+        would allow them to visualize specific products
+        in their rooms before deciding what to purchase.
+      </p>
+
+      <p>
+        <strong>Bring shopping into the experience.</strong>
+        Eventually, we'd like users to be able to shop
+        for furniture and complete purchases directly
+        through our website. Rather than switching between
+        multiple websites to plan and furnish a room,
+        users could do everything in one place.
+      </p>
+
+      <p>
+        <strong>Get more user feedback.</strong>
+        We'd want to see how people actually use the
+        application when planning their own rooms and
+        identify which parts of the experience could
+        be easier to navigate.
+      </p>
+
+    </section>
+
+
+    <!-- FUTURE PRODUCT VISION -->
+
+    <figure class="case-cover">
+
+      <img src="../img/room-planner/future.png"
+        alt="Concept for integrating furniture shopping
+        into the 3D Room Planner"
+        loading="lazy">
+
+      <figcaption>
+        A future concept for connecting room planning
+        with real furniture products and shopping.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- PERSONAL REFLECTION -->
+
+    <section class="case-section case-reflection">
+
+      <h2>What I took away</h2>
+
+      <p>
+        This project made me realize how much work goes
+        into making something feel simple. Building an
+        interactive feature is one thing, but making it
+        intuitive enough that someone immediately knows
+        how to use it is another.
+      </p>
+
+      <p>
+        I also learned a lot about working on a project
+        where different technical components depend on
+        each other. Understanding how my work connected
+        to the rest of the application helped me make
+        better decisions about both the interface and
+        the overall user experience.
+      </p>
+
+      <p>
+        One of my favorite parts of this project was
+        getting to work on something I could genuinely
+        see myself using. It was exciting to take an
+        everyday problem and explore how technology
+        could make it a little easier.
+      </p>
+
+    </section>
+
+
+    <!-- LIVE PROJECT -->
+
+    <div class="case-links case-links-center">
+
+      <a href="https://plan-your-3d-room.vercel.app/"
+        target="_blank" rel="noopener noreferrer">
+        Explore the Live Project ↗
       </a>
-    </article>
+
+    </div>
+
+
+    <!-- PROJECT NAVIGATION -->
+
+    <nav class="case-navigation" aria-label="Project navigation">
+
+      <a href="groundwork.html" class="case-nav-link">
+
+        <span>← Previous project</span>
+
+        <strong>GroundWork AI</strong>
+
+      </a>
+
+      <a href="hris.html" class="case-nav-link case-next">
+
+        <span>Next project →</span>
+
+        <strong>Global Retail United HRIS</strong>
+
+      </a>
+
+    </nav>
+
   </main>
+
+
+  <!-- FOOTER -->
 
   <footer class="site-footer" id="contact">
 
@@ -399,8 +849,7 @@
 
       <a href="https://www.linkedin.com/in/slee3177/"
         class="btn ghost"
-        target="_blank"
-        rel="noopener noreferrer">
+        target="_blank" rel="noopener noreferrer">
         LinkedIn ↗
       </a>
 
@@ -409,5 +858,7 @@
   </footer>
 
   <script src="../script.js"></script>
+
 </body>
+
 </html>
