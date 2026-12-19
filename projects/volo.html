@@ -1,405 +1,828 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Volo | Savannah Lee</title>
-  <meta name="description" content="A volunteer management platform designed to simplify volunteer scheduling and coordination." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
-  <link rel="icon" type="image/png" href="img/favicon.png" />
+
+  <meta name="description"
+    content="A community-driven volunteer platform that helps people
+    discover opportunities, manage shifts, and create their own
+    volunteer events.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="icon" type="image/png" href="../img/favicon.png">
+
 </head>
 
-<body>
+<body class="case-study-page">
+
+  <!-- NAVIGATION -->
+
   <header class="nav">
-    <a href="#top" class="logo">SL</a>
-    <nav>
-      <a href="about.html">About</a>
-      <a href="#work">Projects</a>
-      <a href="leadership.html">Leadership</a>
-      <a href="files/resume.pdf"
-         class="nav-resume" target="_blank"
-         rel="noopener noreferrer">Resume ↗</a>
+
+    <a href="../index.html" class="logo">SL</a>
+
+    <nav aria-label="Main navigation">
+
+      <a href="../about.html">About</a>
+
+      <a href="../index.html#work" class="current">
+        Projects
+      </a>
+
+      <a href="../leadership.html">Experience</a>
+
+      <a href="../files/resume.pdf" class="nav-resume"
+        target="_blank" rel="noopener noreferrer">
+        Resume ↗
+      </a>
+
     </nav>
+
   </header>
 
-  <main>
-    <article class="detail">
-      <a href="../index.html#work" class="back-link">← Back to Work</a>
+  <main class="case-study">
 
-      <!-- Project Introduction -->
-      <header class="detail-header">
-        <p class="eyebrow">INFO 340 · Fall 2026</p>
-        <h1>Volo</h1>
-        <p class="detail-lede">
-          A volunteer management platform that simplifies
-          finding, signing up for, and coordinating volunteer
-          shifts while prioritizing accessibility and ease of use.
+    <a href="../index.html#work" class="case-back">
+      ← Back to projects
+    </a>
+
+
+    <!-- PROJECT HERO -->
+
+    <section class="case-hero">
+
+      <p class="case-eyebrow">
+        Volo · INFO 340
+      </p>
+
+      <h1>Making it a little easier to give back</h1>
+
+      <p class="case-subtitle">
+        A community-driven volunteer platform that helps
+        people discover meaningful opportunities, manage
+        their commitments, and create their own events
+        to bring their communities together.
+      </p>
+
+    </section>
+
+
+    <!-- IMAGE 01: PROJECT COVER -->
+
+    <figure class="case-cover">
+
+      <img src="../img/volo/cover.png"
+        alt="Volo volunteer opportunity browsing interface">
+
+      <figcaption>
+        Discovering volunteer opportunities through Volo.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- PROJECT DETAILS -->
+
+    <section class="case-meta" aria-label="Project details">
+
+      <div class="case-meta-item">
+        <h2>Timeline</h2>
+        <p>Fall 2026</p>
+      </div>
+
+      <div class="case-meta-item">
+        <h2>Role</h2>
+        <p>Frontend Developer</p>
+      </div>
+
+      <div class="case-meta-item">
+        <h2>Project Type</h2>
+        <p>Academic Team Project</p>
+      </div>
+
+      <div class="case-meta-item">
+        <h2>Tools</h2>
+        <p>
+          React, JavaScript, HTML, CSS,
+          Firebase, React Router
         </p>
-      </header>
+      </div>
 
-      <!-- Project Overview -->
-      <dl class="facts">
-        <div>
-          <dt>My role</dt>
-          <dd>Frontend Developer</dd>
-        </div>
-        <div>
-          <dt>Team</dt>
-          <dd>Collaborative course project</dd>
-        </div>
-        <div>
-          <dt>Timeline</dt>
-          <dd>Fall 2026</dd>
-        </div>
-        <div>
-          <dt>Tools</dt>
-          <dd>React · JavaScript · HTML · CSS · Vite · React Router</dd>
-        </div>
-      </dl>
+    </section>
 
-      <!-- Project Cover -->
-      <figure class="detail-hero">
-        <img
-          class="thumb-4-img"
-          src="../img/volo-hero.jpg"
-          alt="Volo volunteer management platform"
-        />
+
+    <!-- PROJECT OVERVIEW -->
+
+    <div class="case-overview-grid three">
+
+      <section class="case-overview-item">
+
+        <p class="case-label">Problem</p>
+
+        <h2>Volunteering shouldn't be complicated</h2>
+
+        <p>
+          Finding volunteer opportunities that fit
+          individual interests, schedules, and accessibility
+          needs can take more effort than it should.
+        </p>
+
+      </section>
+
+      <section class="case-overview-item">
+
+        <p class="case-label">My Role</p>
+
+        <h2>Building the volunteer experience</h2>
+
+        <p>
+          I primarily developed the event cards and
+          individual event pages, focusing on how users
+          discover opportunities and explore available shifts.
+        </p>
+
+      </section>
+
+      <section class="case-overview-item">
+
+        <p class="case-label">Result</p>
+
+        <h2>One place to get involved</h2>
+
+        <p>
+          Our team built an interactive web application
+          where users can discover events, register for
+          shifts, manage commitments, and create opportunities.
+        </p>
+
+      </section>
+
+    </div>
+
+
+    <!-- PROJECT LINK -->
+
+    <div class="case-links case-links-center">
+
+      <a href="https://volo-36c7d.firebaseapp.com/"
+        target="_blank" rel="noopener noreferrer">
+        Explore Volo ↗
+      </a>
+
+    </div>
+
+
+    <!-- BACKGROUND -->
+
+    <section class="case-section">
+
+      <p class="case-label">Background</p>
+
+      <h2>Giving back should be the easy part</h2>
+
+      <p>
+        Volunteering is a great way to get involved in
+        your community, but finding an opportunity that
+        works for you isn't always straightforward.
+      </p>
+
+      <p>
+        Between searching for events, figuring out what
+        roles are available, and keeping track of commitments,
+        there can be a lot of steps before someone actually
+        gets to volunteer.
+      </p>
+
+      <p>
+        We also wanted to consider people who have an idea
+        for a volunteer event but need a way to share it
+        with others and organize participation.
+      </p>
+
+      <p>
+        As part of INFO 340 at the University of Washington,
+        our team set out to build a platform that brings
+        these experiences together in one place.
+      </p>
+
+    </section>
+
+
+    <!-- DESIGN QUESTION -->
+
+    <section class="case-question">
+
+      <h2>
+        How might we make it easier for people to find,
+        participate in, and create meaningful volunteer
+        opportunities within their communities?
+      </h2>
+
+    </section>
+
+
+    <!-- PRODUCT OVERVIEW -->
+
+    <section class="case-section">
+
+      <h2>What we built</h2>
+
+      <p>
+        Volo is a volunteer scheduling application that
+        allows users to browse events, explore available
+        roles, sign up for shifts, and manage their
+        commitments.
+      </p>
+
+      <p>
+        Users can also create their own volunteer events
+        and add shifts for others to join, making the
+        platform a place to both participate in and
+        contribute to their communities.
+      </p>
+
+    </section>
+
+
+    <!-- CORE FEATURES -->
+
+    <div class="case-overview-grid three">
+
+      <section class="case-overview-item">
+
+        <h2>Discover</h2>
+
+        <p>
+          Browse volunteer opportunities and filter
+          events based on roles and accessibility needs.
+        </p>
+
+      </section>
+
+      <section class="case-overview-item">
+
+        <h2>Participate</h2>
+
+        <p>
+          Explore event details, sign up for shifts,
+          and keep track of volunteer commitments.
+        </p>
+
+      </section>
+
+      <section class="case-overview-item">
+
+        <h2>Create</h2>
+
+        <p>
+          Organize new volunteer events and create
+          shifts for other community members to join.
+        </p>
+
+      </section>
+
+    </div>
+
+
+    <!-- IMAGE 02: USER WORKFLOW -->
+
+    <figure class="case-cover">
+
+      <img src="../img/volo/workflow.png"
+        alt="Volo user workflow for discovering, joining,
+        managing, and creating volunteer opportunities"
+        loading="lazy">
+
+      <figcaption>
+        One platform for participating in and creating
+        volunteer opportunities.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- MY CONTRIBUTIONS -->
+
+    <section class="case-section">
+
+      <p class="case-label">My Contributions</p>
+
+      <h2>Helping users find the right opportunity</h2>
+
+      <p>
+        My main focus was developing the event cards
+        and individual event pages. These were two
+        important parts of the application because
+        they helped users decide which opportunities
+        were right for them.
+      </p>
+
+      <p>
+        I wanted users to get a good understanding
+        of an event without having to click through
+        every listing individually, while still giving
+        them access to more detailed information
+        when they needed it.
+      </p>
+
+    </section>
+
+
+    <!-- IMAGE 03: EVENT CARDS -->
+
+    <div class="case-split">
+
+      <div class="case-split-content">
+
+        <h3>Making opportunities easy to browse</h3>
+
+        <p>
+          I developed reusable event cards that display
+          an event's image, title, location, description,
+          and available volunteer roles.
+        </p>
+
+        <p>
+          Each card also shows how many spots are
+          available for different roles, helping users
+          quickly understand what opportunities
+          are still open.
+        </p>
+
+        <p>
+          Using reusable React components allowed me
+          to maintain a consistent layout while
+          dynamically displaying information for
+          different events.
+        </p>
+
+      </div>
+
+      <figure>
+
+        <img src="../img/volo/event-cards.png"
+          alt="Reusable Volo event cards displaying volunteer
+          roles and available spots"
+          loading="lazy">
+
+        <figcaption>
+          Making important event information
+          available at a glance.
+        </figcaption>
+
       </figure>
 
-      <!-- The Problem -->
-      <section class="detail-section">
-        <h2>The Problem</h2>
+    </div>
+
+
+    <!-- IMAGE 04: EVENT DETAIL PAGE -->
+
+    <div class="case-split reverse">
+
+      <div class="case-split-content">
+
+        <h3>Giving users the details they need</h3>
+
         <p>
-          Volunteering is a meaningful way to get involved
-          in a community, but finding opportunities that
-          align with someone's schedule, interests, and
-          accessibility needs can be challenging.
+          I also worked on the individual event page,
+          where users can learn more about an event
+          and explore the different shifts available.
         </p>
+
         <p>
-          Volunteer coordinators also face challenges when
-          organizing shifts, managing sign-ups, and finding
-          replacements when volunteers are no longer available.
-          Without a centralized platform, these responsibilities
-          can become difficult to manage.
+          The page brings together the event's description,
+          location, available roles, and registration
+          options so users have the information they
+          need before signing up.
         </p>
+
         <p>
-          Our goal was to create a platform that makes
-          volunteering more approachable while simplifying
-          scheduling and communication for both volunteers
-          and coordinators.
+          We used React Router to dynamically display
+          the selected event rather than creating
+          a separate HTML page for every opportunity.
         </p>
-      </section>
 
-      <!-- My Contributions -->
-      <section class="detail-section">
-        <h2>My Contributions</h2>
-        <ul class="detail-list">
-          <li>
-            Developed reusable React components to display
-            volunteer events and shift information consistently
-            throughout the platform.
-          </li>
-          <li>
-            Designed and implemented shift cards that communicate
-            important details, including dates, locations,
-            available roles, and accessibility information.
-          </li>
-          <li>
-            Built the individual shift detail page using
-            React Router and dynamic route parameters to
-            display event-specific information.
-          </li>
-          <li>
-            Integrated shift sign-up forms into the event
-            detail page, allowing users to view available
-            shifts and sign up for opportunities.
-          </li>
-          <li>
-            Incorporated semantic HTML and accessibility
-            considerations to create a more structured
-            and inclusive user experience.
-          </li>
-          <li>
-            Collaborated with teammates using Git and GitHub
-            to integrate components and maintain a consistent
-            website structure.
-          </li>
-        </ul>
-      </section>
-
-      <!-- Process -->
-      <section class="detail-section">
-        <h2>Our Process</h2>
-
-        <ol class="process-list">
-          <li class="process-step">
-            <span class="process-num">01</span>
-            <div>
-              <h3>Understanding Volunteer Needs</h3>
-              <p>
-                We identified common challenges faced by
-                volunteers and coordinators, including
-                discovering opportunities, managing schedules,
-                finding shift coverage, and understanding
-                accessibility accommodations.
-              </p>
-            </div>
-          </li>
-
-          <li class="process-step">
-            <span class="process-num">02</span>
-            <div>
-              <h3>Designing the Website Structure</h3>
-              <p>
-                We organized the platform around key user
-                tasks, including browsing opportunities,
-                viewing personal shifts, finding shifts
-                that need coverage, and managing volunteer
-                schedules.
-              </p>
-            </div>
-          </li>
-
-          <li class="process-step">
-            <span class="process-num">03</span>
-            <div>
-              <h3>Building Reusable Components</h3>
-              <p>
-                I focused on developing reusable event and
-                shift components that display information
-                dynamically. This helped maintain consistency
-                across the platform while reducing repeated
-                code.
-              </p>
-            </div>
-          </li>
-
-          <li class="process-step">
-            <span class="process-num">04</span>
-            <div>
-              <h3>Adding Interactivity and Navigation</h3>
-              <p>
-                We transitioned our initial website into
-                a React application, incorporating dynamic
-                content, interactive components, and
-                client-side routing to create a more
-                functional user experience.
-              </p>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <!-- Key Decisions -->
-      <section class="detail-section">
-        <h2>Key Design Decisions</h2>
-
-        <div class="decision">
-          <h3>Prioritizing Accessibility</h3>
-          <p>
-            We included accessibility information directly
-            within volunteer opportunities and provided
-            accessibility-based filtering options. This
-            helps volunteers identify opportunities that
-            align with their individual needs before
-            signing up.
-          </p>
-        </div>
-
-        <div class="decision">
-          <h3>Making Information Easy to Scan</h3>
-          <p>
-            I designed shift cards to communicate essential
-            information through clear headings, role labels,
-            dates, locations, and accessibility tags.
-            This allows users to compare opportunities
-            without opening every individual event.
-          </p>
-        </div>
-
-        <div class="decision">
-          <h3>Creating Reusable Components</h3>
-          <p>
-            Rather than building separate layouts for every
-            volunteer opportunity, I used reusable React
-            components and dynamic data to maintain a
-            consistent experience and make the application
-            easier to maintain.
-          </p>
-        </div>
-
-        <div class="decision">
-          <h3>Supporting Different User Roles</h3>
-          <p>
-            Volunteers and coordinators have different
-            responsibilities and goals. We designed separate
-            views to help each user access the information
-            and functionality most relevant to their role.
-          </p>
-        </div>
-      </section>
-
-      <!-- Key Features -->
-      <section class="detail-section">
-        <h2>Key Features</h2>
-
-        <div class="deliverables">
-          <div class="deliverable-card">
-            <span class="deliverable-num">01</span>
-            <h3>Volunteer Discovery</h3>
-            <p>
-              Browse volunteer opportunities and narrow
-              results based on dates, roles, and
-              accessibility needs.
-            </p>
-          </div>
-
-          <div class="deliverable-card">
-            <span class="deliverable-num">02</span>
-            <h3>Interactive Shift Sign-Ups</h3>
-            <p>
-              View detailed event information, explore
-              available shifts, and sign up for volunteer
-              opportunities.
-            </p>
-          </div>
-
-          <div class="deliverable-card">
-            <span class="deliverable-num">03</span>
-            <h3>Personal Shift Management</h3>
-            <p>
-              View claimed volunteer shifts and access
-              opportunities that need replacement
-              volunteers through a centralized interface.
-            </p>
-          </div>
-
-          <div class="deliverable-card">
-            <span class="deliverable-num">04</span>
-            <h3>Coordinator Tools</h3>
-            <p>
-              A dedicated coordinator view designed to
-              support volunteer scheduling and shift
-              management.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Optional Project Screenshots -->
-      <!--
-      <section class="detail-section">
-        <h2>A Closer Look</h2>
-
-        <div class="gallery">
-          <figure>
-            <img
-              src="../img/volo-browse.jpg"
-              alt="Volo volunteer browsing page"
-            />
-            <figcaption>
-              Browse and filter volunteer opportunities
-            </figcaption>
-          </figure>
-
-          <figure>
-            <img
-              src="../img/volo-shift.jpg"
-              alt="Volo shift detail page"
-            />
-            <figcaption>
-              Individual event and shift details
-            </figcaption>
-          </figure>
-
-          <figure>
-            <img
-              src="../img/volo-my-shifts.jpg"
-              alt="Volo personal shift management page"
-            />
-            <figcaption>
-              Personal volunteer shift management
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-      -->
-
-      <!-- Outcome -->
-      <section class="detail-section">
-        <h2>Outcome</h2>
-        <p>
-          Our team developed a React-based volunteer
-          management application that brings opportunity
-          discovery, shift sign-ups, and scheduling into
-          one centralized platform.
-        </p>
-        <p>
-          Volo demonstrates how thoughtful web development
-          and accessible design can simplify everyday
-          processes for both volunteers and the organizations
-          that depend on them.
-        </p>
-      </section>
-
-      <!-- Reflection -->
-      <section class="detail-section">
-        <h2>What I Learned</h2>
-        <p>
-          Through Volo, I gained hands-on experience
-          transitioning from static HTML and CSS to a
-          dynamic React application. I became more
-          comfortable working with components, props,
-          dynamic rendering, and client-side routing.
-        </p>
-        <p>
-          Working on a shared codebase also taught me
-          the importance of writing reusable, organized
-          code and communicating with teammates to
-          maintain consistency across different parts
-          of an application.
-        </p>
-        <p>
-          This project helped me better understand how
-          technical decisions influence the user experience
-          and how accessibility can be incorporated
-          throughout the development process rather than
-          treated as an afterthought.
-        </p>
-      </section>
-
-      <!-- Optional Project Links -->
-      <!--
-      <div class="cta-row">
-        <a
-          href="YOUR_LIVE_PROJECT_URL"
-          class="btn primary"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          View Project ↗
-        </a>
-
-        <a
-          href="YOUR_GITHUB_URL"
-          class="btn"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          View GitHub ↗
-        </a>
       </div>
-      -->
 
-      <a href="../index.html#work" class="back-link bottom">
-        ← Back to Work
+      <figure>
+
+        <img src="../img/volo/event-detail.png"
+          alt="Volo individual event page with event information
+          and available volunteer shifts"
+          loading="lazy">
+
+        <figcaption>
+          Exploring a specific volunteer opportunity
+          before making a commitment.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- ACCESSIBILITY -->
+
+    <section class="case-question">
+
+      <h2>
+        Not everyone looks for the same things
+        when choosing where to volunteer.
+      </h2>
+
+    </section>
+
+
+    <section class="case-section">
+
+      <h2>Finding opportunities that work for you</h2>
+
+      <p>
+        Some people might be looking for a particular
+        type of volunteer work, while others need to
+        consider accessibility or personal circumstances
+        before committing to an event.
+      </p>
+
+      <p>
+        Our browsing page includes search functionality,
+        role-based filtering, and accessibility filters
+        to help users narrow down their options.
+      </p>
+
+      <p>
+        Rather than expecting everyone to browse
+        opportunities in the same way, we wanted
+        users to have more control over what they see.
+      </p>
+
+    </section>
+
+
+    <!-- IMAGE 05: SEARCH AND FILTERING -->
+
+    <figure class="case-cover">
+
+      <img src="../img/volo/filters.png"
+        alt="Volo search, role, and accessibility filtering options"
+        loading="lazy">
+
+      <figcaption>
+        Helping users find opportunities that
+        align with their individual needs.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- SHIFT MANAGEMENT -->
+
+    <section class="case-section">
+
+      <h2>What happens after signing up?</h2>
+
+      <p>
+        Finding an opportunity is only one part of
+        volunteering. Schedules change, unexpected
+        things happen, and sometimes people can no
+        longer make a shift they signed up for.
+      </p>
+
+      <p>
+        We created a My Shifts page where users can
+        review their commitments, track their volunteer
+        hours, cancel registrations, and request coverage.
+      </p>
+
+      <p>
+        The Needs Cover page gives other volunteers
+        a way to discover shifts that need someone
+        else to step in.
+      </p>
+
+    </section>
+
+
+    <!-- IMAGES 06 & 07: SHIFT MANAGEMENT -->
+
+    <div class="case-photo-grid">
+
+      <figure>
+
+        <img src="../img/volo/my-shifts.png"
+          alt="Volo My Shifts page displaying volunteer commitments"
+          loading="lazy">
+
+        <figcaption>
+          Keeping track of registered shifts
+          and volunteer hours.
+        </figcaption>
+
+      </figure>
+
+      <figure>
+
+        <img src="../img/volo/needs-cover.png"
+          alt="Volo Needs Cover page showing shifts
+          that require coverage"
+          loading="lazy">
+
+        <figcaption>
+          Giving volunteers a way to help
+          when someone else cannot make a shift.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- EVENT CREATION -->
+
+    <section class="case-section">
+
+      <h2>Creating opportunities for others</h2>
+
+      <p>
+        We wanted Volo to be more than just a place
+        to find volunteer opportunities. We also
+        wanted people to be able to create their own
+        events and bring others together around
+        something they care about.
+      </p>
+
+      <p>
+        Through the event creation page, users can
+        enter information about a new volunteer event
+        and create shifts for others to sign up for.
+      </p>
+
+      <p>
+        This makes it possible for users to contribute
+        to their communities in different ways,
+        whether they're joining an existing event
+        or organizing something of their own.
+      </p>
+
+    </section>
+
+
+    <!-- IMAGE 08: EVENT CREATION -->
+
+    <figure class="case-cover">
+
+      <img src="../img/volo/create-event.png"
+        alt="Volo event and volunteer shift creation forms"
+        loading="lazy">
+
+      <figcaption>
+        Creating new volunteer opportunities
+        for the community.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- TECHNICAL DEVELOPMENT -->
+
+    <section class="case-section">
+
+      <p class="case-label">Development</p>
+
+      <h2>From static pages to an interactive application</h2>
+
+      <p>
+        We started the project by building static
+        pages with HTML and CSS before transitioning
+        into React.
+      </p>
+
+      <p>
+        Moving into React changed the way I thought
+        about building websites. Instead of repeating
+        the same HTML for every event, I could build
+        reusable components that displayed different
+        information based on the data they received.
+      </p>
+
+      <p>
+        We also used React Router to connect our
+        pages and Firebase to support persistent
+        volunteer signup data.
+      </p>
+
+    </section>
+
+
+    <!-- TECHNICAL FEATURES -->
+
+    <div class="case-overview-grid three">
+
+      <section class="case-overview-item">
+
+        <h2>Reusable Components</h2>
+
+        <p>
+          React components that display event
+          information consistently across the application.
+        </p>
+
+      </section>
+
+      <section class="case-overview-item">
+
+        <h2>Dynamic Routing</h2>
+
+        <p>
+          Individual event pages that display
+          information based on the selected event.
+        </p>
+
+      </section>
+
+      <section class="case-overview-item">
+
+        <h2>Interactive Data</h2>
+
+        <p>
+          React state and Firebase-supported
+          signup data for volunteer interactions.
+        </p>
+
+      </section>
+
+    </div>
+
+
+    <!-- IMAGE 09: APPLICATION ARCHITECTURE -->
+
+    <figure class="case-cover">
+
+      <img src="../img/volo/architecture.png"
+        alt="Volo application structure showing React components,
+        routing, state management, and Firebase signup data"
+        loading="lazy">
+
+      <figcaption>
+        Connecting reusable components, dynamic routing,
+        application state, and volunteer signup data.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- COLLABORATION -->
+
+    <section class="case-section">
+
+      <h2>Building different pieces of the same experience</h2>
+
+      <p>
+        Since everyone on our team worked on different
+        parts of the application, we had to make sure
+        our individual contributions worked together.
+      </p>
+
+      <p>
+        A change to the way event or shift information
+        was structured could affect multiple pages,
+        so communicating those changes became an
+        important part of our development process.
+      </p>
+
+      <p>
+        Working through bugs, merging code, and
+        connecting our components gave me a better
+        understanding of what it takes to build
+        an application as a team.
+      </p>
+
+    </section>
+
+
+    <!-- FUTURE IMPROVEMENTS -->
+
+    <section class="case-section case-reflection">
+
+      <h2>If we kept building</h2>
+
+      <p>
+        <strong>Make scheduling more personalized.</strong>
+        I'd love to give users a way to specify their
+        availability and discover opportunities that
+        fit their schedules more easily.
+      </p>
+
+      <p>
+        <strong>Introduce reminders and notifications.</strong>
+        I'd want users to receive reminders about
+        upcoming shifts and notifications when
+        a shift they requested coverage for
+        has been picked up.
+      </p>
+
+      <p>
+        <strong>Improve the event creation experience.</strong>
+        I'd explore ways to make organizing volunteer
+        events easier, such as adding recurring shifts
+        and allowing users to update event information.
+      </p>
+
+      <p>
+        <strong>Test with actual volunteers.</strong>
+        I'd want to understand how people use the
+        application in practice and identify areas
+        where we could make the experience more
+        intuitive and accessible.
+      </p>
+
+    </section>
+
+
+    <!-- IMAGE 10: FUTURE CONCEPT -->
+
+    <figure class="case-cover">
+
+      <img src="../img/volo/future-concept.png"
+        alt="Future Volo concept featuring a personalized
+        volunteer calendar and shift notifications"
+        loading="lazy">
+
+      <figcaption>
+        An exploratory concept for personalized
+        scheduling and volunteer notifications.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- PERSONAL REFLECTION -->
+
+    <section class="case-section case-reflection">
+
+      <h2>What I took away</h2>
+
+      <p>
+        One of my biggest takeaways from Volo was
+        understanding how much goes into building
+        a website beyond what someone sees on
+        the screen.
+      </p>
+
+      <p>
+        Working with React helped me understand how
+        components, data, and user interactions fit
+        together. I also learned how important it is
+        to consider the rest of the application
+        when working on an individual feature.
+      </p>
+
+      <p>
+        I've always enjoyed being involved in my
+        community, so getting to build something
+        centered around volunteering made this
+        project especially meaningful to me.
+      </p>
+
+    </section>
+
+
+    <!-- PROJECT NAVIGATION -->
+
+    <nav class="case-navigation" aria-label="Project navigation">
+
+      <a href="convobee.html" class="case-nav-link">
+
+        <span>← Previous project</span>
+        <strong>ConvoBee</strong>
+
       </a>
-    </article>
+
+      <a href="../index.html#work"
+        class="case-nav-link case-next">
+
+        <span>Back to →</span>
+        <strong>All Projects</strong>
+
+      </a>
+
+    </nav>
+
   </main>
+
+
+  <!-- FOOTER -->
 
   <footer class="site-footer" id="contact">
 
@@ -419,8 +842,7 @@
 
       <a href="https://www.linkedin.com/in/slee3177/"
         class="btn ghost"
-        target="_blank"
-        rel="noopener noreferrer">
+        target="_blank" rel="noopener noreferrer">
         LinkedIn ↗
       </a>
 
@@ -429,5 +851,7 @@
   </footer>
 
   <script src="../script.js"></script>
+
 </body>
+
 </html>
