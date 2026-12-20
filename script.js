@@ -135,3 +135,102 @@ document.querySelectorAll('.hobby-gallery').forEach(gallery => {
 });
 const hobbyHint = document.querySelector('.hobby-hint');
 if (hobbyHint) hobbyHint.textContent = 'Click a photo to shuffle through my memories.';
+
+/* ========================================
+   IMAGE LIGHTBOX
+======================================== */
+
+function initImageLightbox() {
+  const images = document.querySelectorAll(
+    ".case-study figure img"
+  );
+
+  if (!images.length) return;
+
+  const lightbox = document.createElement("dialog");
+
+  lightbox.className = "image-lightbox";
+  lightbox.setAttribute("aria-label", "Enlarged image");
+
+  lightbox.innerHTML = `
+    <button class="lightbox-close"
+      aria-label="Close image">
+      &times;
+    </button>
+
+    <img src="" alt="">
+
+    <p class="lightbox-caption"></p>
+  `;
+
+  document.body.appendChild(lightbox);
+
+  const lightboxImage = lightbox.querySelector("img");
+  const caption = lightbox.querySelector(".lightbox-caption");
+  const closeButton = lightbox.querySelector(".lightbox-close");
+
+  let activeImage = null;
+
+  function openLightbox(image) {
+    activeImage = image;
+
+    lightboxImage.src = image.currentSrc || image.src;
+    lightboxImage.alt = image.alt;
+
+    const figure = image.closest("figure");
+    const figcaption = figure?.querySelector("figcaption");
+
+    caption.textContent = figcaption
+      ? figcaption.textContent.trim()
+      : image.alt;
+
+    lightbox.showModal();
+    document.body.classList.add("lightbox-open");
+
+    closeButton.focus();
+  }
+
+  images.forEach(image => {
+    image.tabIndex = 0;
+    image.setAttribute("role", "button");
+    image.setAttribute(
+      "aria-label",
+      `Enlarge image: ${image.alt}`
+    );
+
+    image.addEventListener("click", () => {
+      openLightbox(image);
+    });
+
+    image.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openLightbox(image);
+      }
+    });
+  });
+
+  closeButton.addEventListener("click", () => {
+    lightbox.close();
+  });
+
+  lightbox.addEventListener("click", event => {
+    if (event.target === lightbox) {
+      lightbox.close();
+    }
+  });
+
+  lightbox.addEventListener("close", () => {
+    document.body.classList.remove("lightbox-open");
+    activeImage?.focus();
+  });
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener(
+    "DOMContentLoaded",
+    initImageLightbox
+  );
+} else {
+  initImageLightbox();
+}
