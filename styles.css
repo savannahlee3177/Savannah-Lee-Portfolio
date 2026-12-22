@@ -190,8 +190,8 @@ img {
 
 .hero {
   position: relative;
-  min-height: calc(72vh - 68px);
-  min-height: calc(72svh - 68px);
+  min-height: calc(100vh - 68px);
+  min-height: calc(100svh - 68px);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -1215,89 +1215,107 @@ a.role-link:hover .read-more {
 .experience-timeline {
   list-style: none;
   position: relative;
-  margin: 0 0 0 0.5rem;
-  padding: 0 0 0 2rem;
-  border-left: 2px solid var(--sage);
+  margin: 0;
+  padding: 0 0 0 2.25rem;
+}
+
+/* thin, quiet line instead of a thick colored one */
+.experience-timeline::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.9rem;
+  bottom: 0.5rem;
+  width: 1px;
+  background: var(--deep-blue);
+  opacity: 0.25;
 }
 
 .experience-item {
   position: relative;
-  padding: 0 0 2rem;
-  margin-bottom: 1.75rem;
-  border-bottom: 1px solid var(--line);
+  padding-bottom: 2.75rem;
 }
 
 .experience-item:last-child {
-  margin-bottom: 0;
   padding-bottom: 0;
-  border-bottom: none;
 }
 
+/* small ring marker, same color for every job */
 .experience-item::before {
   content: "";
   position: absolute;
-  top: 0.5rem;
-  left: calc(-2rem - 7px);
-  width: 12px;
-  height: 12px;
-  background: var(--sage);
-  border: 2px solid var(--ivory);
+  top: 0.65rem;
+  left: calc(-2.25rem);
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
+  background: var(--deep-blue);
+  box-shadow: 0 0 0 4px var(--ivory);
 }
 
-.experience-item:first-child::before {
-  background: var(--dusty-blue);
-}
-
-.experience-item:last-child::before {
-  background: var(--dusty-rose);
+/* upcoming job gets an open ring */
+.experience-item.upcoming::before {
+  background: var(--ivory);
+  border: 1.5px solid var(--deep-blue);
+  width: 10px;
+  height: 10px;
+  left: calc(-2.25rem - 0.5px);
 }
 
 .experience-heading {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: baseline;
   gap: 1rem;
   flex-wrap: wrap;
-  margin-bottom: 0.5rem;
 }
 
 .experience-heading h3 {
-  font-size: 1.4rem;
-  margin: 0 0 0.25rem;
+  font-size: 1.45rem;
+  margin: 0;
   color: var(--deep-blue);
 }
 
 .experience-role {
   font-size: 1rem;
   font-weight: 500;
-  color: var(--dusty-blue-deep);
-  margin: 0;
+  color: var(--muted);
+  margin: 0.15rem 0 0;
 }
 
 .experience-date {
-  font-size: 0.8rem;
-  color: var(--muted);
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 1rem;
+  color: var(--deep-blue);
   white-space: nowrap;
-  padding-top: 0.35rem;
 }
 
 .experience-location {
   font-size: 0.85rem;
   color: var(--muted);
-  margin-bottom: 0.75rem;
+  margin: 0.2rem 0 0;
 }
 
 .experience-description {
-  max-width: 750px;
+  max-width: 680px;
   line-height: 1.7;
-  margin: 0.75rem 0;
+  margin: 0.75rem 0 0;
 }
 
-.experience-skills {
-  color: var(--muted);
-  font-size: 0.8rem;
-  margin-top: 0.75rem;
+@media (max-width: 640px) {
+  .experience-timeline {
+    padding-left: 1.75rem;
+  }
+
+  .experience-item::before,
+  .experience-item.upcoming::before {
+    left: -1.75rem;
+  }
+
+  .experience-heading {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
 }
 
 
@@ -2051,23 +2069,6 @@ button:focus-visible {
   .role-when {
     max-width: none;
     text-align: left;
-    padding-top: 0;
-  }
-
-  .experience-timeline {
-    padding-left: 1.5rem;
-  }
-
-  .experience-item::before {
-    left: calc(-1.5rem - 7px);
-  }
-
-  .experience-heading {
-    flex-direction: column;
-    gap: 0.25rem;
-  }
-
-  .experience-date {
     padding-top: 0;
   }
 
@@ -3377,4 +3378,39 @@ button:focus-visible {
   object-fit: cover;
   object-position: center;
   flex-shrink: 0;
+}
+
+/* ========================================
+   HERO NAME HOVER (color sweep)
+======================================== */
+
+.hero h1 .nowrap {
+  display: inline-block;
+  position: relative;
+  z-index: 2;
+  cursor: default;
+}
+
+.hero h1 .wave-letter {
+  display: inline-block;
+  transition: color 0.4s ease;
+}
+
+.hero h1 .nowrap:hover .wave-letter {
+  animation: name-sweep 1.1s ease forwards;
+  animation-delay: calc(var(--i) * 0.06s);
+}
+
+@keyframes name-sweep {
+  0% { color: var(--deep-blue); }
+  30% { color: var(--dusty-rose); }
+  65% { color: var(--sage); }
+  100% { color: var(--rose-deep); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero h1 .nowrap:hover .wave-letter {
+    animation: none;
+    color: var(--rose-deep);
+  }
 }

@@ -234,3 +234,21 @@ if (document.readyState === "loading") {
 } else {
   initImageLightbox();
 }
+
+// Hero name wave: wrap each letter so it can bounce on hover
+const heroName = document.querySelector(".hero h1 .nowrap");
+
+if (heroName) {
+  const text = heroName.textContent;
+  heroName.setAttribute("aria-label", text);
+  heroName.textContent = "";
+
+  [...text].forEach((char, i) => {
+    const letter = document.createElement("span");
+    letter.className = "wave-letter";
+    letter.setAttribute("aria-hidden", "true");
+    letter.style.setProperty("--i", i);
+    letter.textContent = char === " " ? "\u00A0" : char;
+    heroName.appendChild(letter);
+  });
+}
